@@ -1635,11 +1635,11 @@ async function 处理订阅值(请求241, 用户240 = null) {
   const 本地值235 = {
     zh: {
       title: 解码64('6K6i6ZiF5Lit5b+D'),
-      subtitle: '多客户端支持 • 智能优选 • 一键生成',
-      selectClient: '[ 选择客户端 ]',
-      systemStatus: '[ 系统状态 ]',
-      configManagement: '[ 配置管理 ]',
-      relatedLinks: '[ 相关链接 ]',
+      subtitle: '多客户端订阅、智能优选，一键生成。',
+      selectClient: '选择客户端',
+      systemStatus: '系统状态',
+      configManagement: '配置管理',
+      relatedLinks: '相关链接',
       checking: '检测中...',
       workerRegion: 'Worker地区: ',
       detectionMethod: '检测方式: ',
@@ -1648,24 +1648,24 @@ async function 处理订阅值(请求241, 用户240 = null) {
       regionMatch: '地区匹配: ',
       selectionLogic: '选择逻辑: ',
       kvStatusChecking: '检测KV状态中...',
-      kvEnabled: '✅ KV存储已启用，可以使用配置管理功能',
-      kvDisabled: '⚠️ KV存储未启用或未配置',
-      specifyRegion: '指定地区 (wk):',
+      kvEnabled: 'KV存储已启用，可以使用配置管理功能',
+      kvDisabled: 'KV存储未启用或未配置',
+      specifyRegion: '指定地区 (wk)',
       autoDetect: 解码64('5a6Y5pa555u06L+e'),
       saveRegion: '保存地区配置',
-      protocolSelection: 解码64('5Y2P6K6u6YCJ5oupOg=='),
+      protocolSelection: 解码64('5Y2P6K6u6YCJ5oup'),
       enableProtoV: 解码64('5ZCv55SoIFZMRVNTIOWNj+iurg=='),
       enableProtoT: 解码64('5ZCv55SoIFRyb2phbiDljY/orq4='),
       enableXhttp: 解码64('5ZCv55SoIHhodHRwIOWNj+iurg=='),
-      altPassword: 解码64('VHJvamFuIOWvhueggSAo5Y+v6YCJKTo='),
-      customPath: '自定义路径 (d):',
-      customIP: 解码64('6Ieq5a6a5LmJUHJveHlJUCAocCk6'),
-      preferredIPs: '优选IP列表 (yx):',
-      preferredIPsURL: '优选IP来源URL (yxURL):',
+      altPassword: 解码64('VHJvamFuIOWvhueggSAo5Y+v6YCJKQ=='),
+      customPath: '自定义路径 (d)',
+      customIP: 解码64('6Ieq5a6a5LmJUHJveHlJUCAocCk='),
+      preferredIPs: '优选IP列表 (yx)',
+      preferredIPsURL: '优选IP来源URL (yxURL)',
       latencyTest: '延迟测试',
-      latencyTestIP: '测试IP/域名:',
+      latencyTestIP: '测试IP/域名',
       latencyTestIPPlaceholder: '输入IP或域名，多个用逗号分隔',
-      latencyTestPort: '端口:',
+      latencyTestPort: '端口',
       startTest: '开始测试',
       stopTest: '停止测试',
       testResult: '测试结果:',
@@ -1677,23 +1677,23 @@ async function 处理订阅值(请求241, 用户240 = null) {
       testComplete: '测试完成',
       latencyMs: '延迟',
       timeout: '超时',
-      ipSource: 'IP来源:',
+      ipSource: 'IP来源',
       manualInput: '手动输入',
       cfRandomIP: 'CF随机IP',
       urlFetch: 'URL获取',
-      randomCount: '生成数量:',
-      fetchURL: '获取URL:',
+      randomCount: '生成数量',
+      fetchURL: '获取URL',
       fetchURLPlaceholder: '输入优选IP的URL地址',
       generateIP: '生成IP',
       fetchIP: '获取IP',
-      socks5Config: 解码64('5Luj55CG6YWN572uIChzKTo='),
-      customHomepage: '自定义首页URL (homepage):',
+      socks5Config: 解码64('5Luj55CG6YWN572uIChzKQ=='),
+      customHomepage: '自定义首页URL (homepage)',
       customHomepagePlaceholder: '例如: https://example.com',
       customHomepageHint: '设置自定义URL作为首页伪装。访问根路径 / 时将显示该URL的内容。留空则显示默认终端页面。',
       saveConfig: '保存配置',
       advancedControl: '高级控制',
-      subscriptionConverter: 解码64('6K6i6ZiF6L2s5o2i5Zyw5Z2AOg=='),
-      builtinPreferred: '内置优选类型:',
+      subscriptionConverter: 解码64('6K6i6ZiF6L2s5o2i5Zyw5Z2A'),
+      builtinPreferred: '内置优选类型',
       enablePreferredDomain: '启用优选域名',
       enablePreferredIP: '启用优选 IP',
       enableNativeAddress: '启用原生地址',
@@ -1702,14 +1702,14 @@ async function 处理订阅值(请求241, 用户240 = null) {
       jkEnable: '开启家宽链式',
       jkHint: 解码64('5byA5LqG5LmL5ZCO5a6i5oi356uv5YiX6KGo5aSa5LiA5Liq44CMQ0xBU0gg5a625a6944CN44CCQ0Yg6IqC54K55bim6Lev77yM5Ye65Y+j5o2i5oiQ5pel5pys44CB6Z+p5Zu9562J5Zyw55qE5a625bqt5a695bim44CC6KaBIENsYXNoIE1ldGEg5YaF5qC4IDEuMTkuMjUg5Lul5LiK5omN6K6k77yMQ2xhc2ggVmVyZ2UgUmV244CBRmxDbGFzaOOAgUNNRkEg6YO96KGM44CC6IqC54K55piv572R5Y+L5YWx5Lqr55qE77yM5pe25LiN5pe25Lya5o6J77yM6K6i6ZiF6YeM5Lya6Ieq5bex5o2i44CC'),
       jkClient: 'CLASH 家宽',
-      allowAPIManagement: '允许API管理 (ae):',
-      regionMatching: '地区匹配 (rm):',
-      downgradeControl: 解码64('5Ye656uZ5pa55byPIChxaik6'),
-      tlsControl: 'TLS控制 (dkby):',
-      preferredControl: '优选控制 (yxby):',
+      allowAPIManagement: '允许API管理 (ae)',
+      regionMatching: '地区匹配 (rm)',
+      downgradeControl: 解码64('5Ye656uZ5pa55byPIChxaik='),
+      tlsControl: 'TLS控制 (dkby)',
+      preferredControl: '优选控制 (yxby)',
       saveAdvanced: '保存高级配置',
       loading: '加载中...',
-      currentConfig: '📍 当前路径配置',
+      currentConfig: '当前路径配置',
       refreshConfig: '刷新配置',
       resetConfig: '重置配置',
       subscriptionCopied: 解码64('6K6i6ZiF6ZO+5o6l5bey5aSN5Yi2'),
@@ -1734,7 +1734,7 @@ async function 处理订阅值(请求241, 用户240 = null) {
       builtinPreferredHint: 解码64('5o6n5Yi26K6i6ZiF5Lit5YyF5ZCr5ZOq5Lqb5YaF572u5LyY6YCJ6IqC54K544CC6buY6K6k5YWo6YOo5ZCv55So44CC'),
       apiEnabledDefault: '默认（关闭API）',
       apiEnabledYes: '开启API管理',
-      apiEnabledHint: '⚠️ 安全提醒：开启后允许通过API动态添加优选IP。建议仅在需要时开启。',
+      apiEnabledHint: '安全提醒：开启后允许通过API动态添加优选IP。建议仅在需要时开启。',
       regionMatchingDefault: '默认（启用地区匹配）',
       regionMatchingNo: '关闭地区匹配',
       regionMatchingHint: '设置为"关闭"时不进行地区智能匹配',
@@ -1750,16 +1750,16 @@ async function 处理订阅值(请求241, 用户240 = null) {
       preferredControlHint: '设置为"关闭优选"时只使用原生地址，不生成优选IP和域名节点',
       regionNames: {
         CF: 解码64('8J+MkCDlrpjmlrnnm7Tov54='),
-        HK: '🇭🇰 香港',
-        US: '🇺🇸 美国',
-        SG: '🇸🇬 新加坡',
-        JP: '🇯🇵 日本',
-        KR: '🇰🇷 韩国',
-        DE: '🇩🇪 德国',
-        SE: '🇸🇪 瑞典',
-        NL: '🇳🇱 荷兰',
-        FI: '🇫🇮 芬兰',
-        GB: '🇬🇧 英国'
+        HK: '🇰 香港',
+        US: '🇸 美国',
+        SG: '🇬 新加坡',
+        JP: '🇵 日本',
+        KR: '🇷 韩国',
+        DE: '🇪 德国',
+        SE: '🇪 瑞典',
+        NL: '🇱 荷兰',
+        FI: '🇮 芬兰',
+        GB: '🇧 英国'
       },
       terminal: '终端 v3.1',
       githubProject: 'GitHub 项目',
@@ -1793,10 +1793,10 @@ async function 处理订阅值(请求241, 用户240 = null) {
     fa: {
       title: 'مرکز اشتراک',
       subtitle: 'پشتیبانی چند کلاینت • انتخاب هوشمند • تولید یک کلیکی',
-      selectClient: '[ انتخاب کلاینت ]',
-      systemStatus: '[ وضعیت سیستم ]',
-      configManagement: '[ مدیریت تنظیمات ]',
-      relatedLinks: '[ لینک‌های مرتبط ]',
+      selectClient: 'انتخاب کلاینت',
+      systemStatus: 'وضعیت سیستم',
+      configManagement: 'مدیریت تنظیمات',
+      relatedLinks: 'لینک‌های مرتبط',
       checking: 'در حال بررسی...',
       workerRegion: 'منطقه Worker: ',
       detectionMethod: 'روش تشخیص: ',
@@ -1805,12 +1805,12 @@ async function 处理订阅值(请求241, 用户240 = null) {
       regionMatch: 'تطبیق منطقه: ',
       selectionLogic: 'منطق انتخاب: ',
       kvStatusChecking: 'در حال بررسی وضعیت KV...',
-      kvEnabled: '✅ ذخیره‌سازی KV فعال است، می‌توانید از مدیریت تنظیمات استفاده کنید',
-      kvDisabled: '⚠️ ذخیره‌سازی KV فعال نیست یا پیکربندی نشده است',
-      specifyRegion: 'تعیین منطقه (wk):',
+      kvEnabled: 'ذخیره‌سازی KV فعال است، می‌توانید از مدیریت تنظیمات استفاده کنید',
+      kvDisabled: 'ذخیره‌سازی KV فعال نیست یا پیکربندی نشده است',
+      specifyRegion: 'تعیین منطقه (wk)',
       autoDetect: 'اتصال مستقیم رسمی',
       saveRegion: 'ذخیره تنظیمات منطقه',
-      protocolSelection: 'انتخاب پروتکل:',
+      protocolSelection: 'انتخاب پروتکل',
       enableProtoV: 解码64('2YHYudin2YTigIzYs9in2LLbjCDZvtix2YjYqtqp2YQgVkxFU1M='),
       enableProtoT: 解码64('2YHYudin2YTigIzYs9in2LLbjCDZvtix2YjYqtqp2YQgVHJvamFu'),
       enableXhttp: 'فعال‌سازی پروتکل xhttp',
@@ -1822,15 +1822,15 @@ async function 处理订阅值(请求241, 用户240 = null) {
       customECHDomain: 'دامنه ECH سفارشی',
       customECHDomainPlaceholder: 'مثال: cloudflare-ech.com',
       customECHDomainHint: 'دامنه استفاده شده در پیکربندی ECH، خالی بگذارید تا از مقدار پیش‌فرض استفاده شود',
-      altPassword: 解码64('2LHZhdiyINi52KjZiNixIFRyb2phbiAo2KfYrtiq24zYp9ix24wpOg=='),
-      customPath: 'مسیر سفارشی (d):',
-      customIP: 解码64('UHJveHlJUCDYs9mB2KfYsdi024wgKHApOg=='),
-      preferredIPs: 'لیست IP ترجیحی (yx):',
-      preferredIPsURL: 'URL منبع IP ترجیحی (yxURL):',
+      altPassword: 解码64('2LHZhdiyINi52KjZiNixIFRyb2phbiAo2KfYrtiq24zYp9ix24wp'),
+      customPath: 'مسیر سفارشی (d)',
+      customIP: 解码64('UHJveHlJUCDYs9mB2KfYsdi024wgKHAp'),
+      preferredIPs: 'لیست IP ترجیحی (yx)',
+      preferredIPsURL: 'URL منبع IP ترجیحی (yxURL)',
       latencyTest: 'تست تاخیر',
-      latencyTestIP: 'IP/دامنه تست:',
+      latencyTestIP: 'IP/دامنه تست',
       latencyTestIPPlaceholder: 'IP یا دامنه وارد کنید، چند مورد با کاما جدا شوند',
-      latencyTestPort: 'پورت:',
+      latencyTestPort: 'پورت',
       startTest: 'شروع تست',
       stopTest: 'توقف تست',
       testResult: 'نتیجه تست:',
@@ -1842,23 +1842,23 @@ async function 处理订阅值(请求241, 用户240 = null) {
       testComplete: 'تست کامل شد',
       latencyMs: 'تاخیر',
       timeout: 'زمان تمام شد',
-      ipSource: 'منبع IP:',
+      ipSource: 'منبع IP',
       manualInput: 'ورودی دستی',
       cfRandomIP: 'IP تصادفی CF',
       urlFetch: 'دریافت از URL',
-      randomCount: 'تعداد تولید:',
-      fetchURL: 'URL دریافت:',
+      randomCount: 'تعداد تولید',
+      fetchURL: 'URL دریافت',
       fetchURLPlaceholder: 'آدرس URL لیست IP را وارد کنید',
       generateIP: 'تولید IP',
       fetchIP: 'دریافت IP',
-      socks5Config: 解码64('2KrZhti424zZhdin2Kog2b7YsdmI2qnYs9uMIChzKTo='),
-      customHomepage: 'URL صفحه اصلی سفارشی (homepage):',
+      socks5Config: 解码64('2KrZhti424zZhdin2Kog2b7YsdmI2qnYs9uMIChzKQ=='),
+      customHomepage: 'URL صفحه اصلی سفارشی (homepage)',
       customHomepagePlaceholder: 'مثال: https://example.com',
       customHomepageHint: 'تنظیم URL سفارشی به عنوان استتار صفحه اصلی. هنگام دسترسی به مسیر اصلی / محتوای این URL نمایش داده می‌شود. اگر خالی بگذارید صفحه ترمینال پیش‌فرض نمایش داده می‌شود.',
       saveConfig: 'ذخیره تنظیمات',
       advancedControl: 'کنترل پیشرفته',
-      subscriptionConverter: 'آدرس تبدیل اشتراک:',
-      builtinPreferred: 'نوع ترجیحی داخلی:',
+      subscriptionConverter: 'آدرس تبدیل اشتراک',
+      builtinPreferred: 'نوع ترجیحی داخلی',
       enablePreferredDomain: 'فعال‌سازی دامنه ترجیحی',
       enablePreferredIP: 'فعال‌سازی IP ترجیحی',
       enableNativeAddress: 'فعال‌سازی آدرس اصلی',
@@ -1867,14 +1867,14 @@ async function 处理订阅值(请求241, 用户240 = null) {
       jkEnable: 'فعال‌سازی زنجیره اینترنت خانگی',
       jkHint: 解码64('2b7YsyDYp9iyINmB2LnYp9mE4oCM2LPYp9iy24zYjCDar9iy24zZhtmHIMKrQ0xBU0gg2K7Yp9mG2q/bjMK7INio2Ycg2YHZh9ix2LPYqiDaqdmE2KfbjNmG2KrigIzZh9inINin2LbYp9mB2Ycg2YXbjOKAjNi02YjYry4g2q/YsdmH4oCM2YfYp9uMIENGINmF2LPbjNixINix2Kcg2KjYp9iyINmF24zigIzaqdmG2YbYryDZiCDYrtix2YjYrNuMINin2LIg2KfbjNmG2KrYsdmG2Kog2K7Yp9mG2q/bjCDamNin2b7ZhtiMINqp2LHZhyDZiCDaqdi02YjYsdmH2KfbjCDYr9uM2q/YsSDYp9iz2KouINmB2YLYtyDZh9iz2KrZhyBDbGFzaCBNZXRhINmG2LPYrtmHIDEuMTkuMjUg2KjZhyDYqNin2YTYpyDYotmGINix2Kcg2YXbjOKAjNi02YbYp9iz2K/YmyBDbGFzaCBWZXJnZSBSZXbYjCBGbENsYXNoINmIIENNRkEg2qnYp9ixINmF24zigIzaqdmG2YbYry4g2q/YsdmH4oCM2YfYpyDYp9i02KrYsdin2qnbjCDZh9iz2KrZhtivINmIINqv2KfZh9uMINmC2LfYuSDZhduM4oCM2LTZiNmG2K/YjCDYp9i02KrYsdin2qkg2K7ZiNiv2LQg2q/YsdmHINiv24zar9ix24wg2LHYpyDYp9mG2KrYrtin2Kgg2YXbjOKAjNqp2YbYry4='),
       jkClient: 'CLASH خانگی',
-      allowAPIManagement: 'اجازه مدیریت API (ae):',
-      regionMatching: 'تطبیق منطقه (rm):',
-      downgradeControl: 解码64('2LHZiNi0INiu2LHZiNisIChxaik6'),
-      tlsControl: 'کنترل TLS (dkby):',
-      preferredControl: 'کنترل ترجیحی (yxby):',
+      allowAPIManagement: 'اجازه مدیریت API (ae)',
+      regionMatching: 'تطبیق منطقه (rm)',
+      downgradeControl: 解码64('2LHZiNi0INiu2LHZiNisIChxaik='),
+      tlsControl: 'کنترل TLS (dkby)',
+      preferredControl: 'کنترل ترجیحی (yxby)',
       saveAdvanced: 'ذخیره تنظیمات پیشرفته',
       loading: 'در حال بارگذاری...',
-      currentConfig: '📍 پیکربندی مسیر فعلی',
+      currentConfig: 'پیکربندی مسیر فعلی',
       refreshConfig: 'تازه‌سازی تنظیمات',
       resetConfig: 'بازنشانی تنظیمات',
       subscriptionCopied: 'لینک اشتراک کپی شد',
@@ -1891,7 +1891,7 @@ async function 处理订阅值(请求241, 用户240 = null) {
       builtinPreferredHint: 'کنترل اینکه کدام گره‌های ترجیحی داخلی در اشتراک گنجانده شوند. به طور پیش‌فرض همه فعال هستند.',
       apiEnabledDefault: 'پیش‌فرض (بستن API)',
       apiEnabledYes: 'فعال‌سازی مدیریت API',
-      apiEnabledHint: '⚠️ هشدار امنیتی: فعال‌سازی این گزینه اجازه می‌دهد IP های ترجیحی از طریق API به طور پویا اضافه شوند. توصیه می‌شود فقط در صورت نیاز فعال کنید.',
+      apiEnabledHint: 'هشدار امنیتی: فعال‌سازی این گزینه اجازه می‌دهد IP های ترجیحی از طریق API به طور پویا اضافه شوند. توصیه می‌شود فقط در صورت نیاز فعال کنید.',
       regionMatchingDefault: 'پیش‌فرض (فعال‌سازی تطبیق منطقه)',
       regionMatchingNo: 'بستن تطبیق منطقه',
       regionMatchingHint: 'وقتی "بستن" تنظیم شود، تطبیق هوشمند منطقه انجام نمی‌شود',
@@ -1906,17 +1906,17 @@ async function 处理订阅值(请求241, 用户240 = null) {
       preferredControlYes: 'بستن ترجیح',
       preferredControlHint: 'وقتی "بستن ترجیح" تنظیم شود، فقط از آدرس اصلی استفاده می‌شود، گره‌های IP و دامنه ترجیحی تولید نمی‌شوند',
       regionNames: {
-        CF: '🌐 مستقیم رسمی',
-        HK: '🇭🇰 هنگ کنگ',
-        US: '🇺🇸 آمریکا',
-        SG: '🇸🇬 سنگاپور',
-        JP: '🇯🇵 ژاپن',
-        KR: '🇰🇷 کره جنوبی',
-        DE: '🇩🇪 آلمان',
-        SE: '🇸🇪 سوئد',
-        NL: '🇳🇱 هلند',
-        FI: '🇫🇮 فنلاند',
-        GB: '🇬🇧 بریتانیا'
+        CF: 'مستقیم رسمی',
+        HK: '🇰 هنگ کنگ',
+        US: '🇸 آمریکا',
+        SG: '🇬 سنگاپور',
+        JP: '🇵 ژاپن',
+        KR: '🇷 کره جنوبی',
+        DE: '🇪 آلمان',
+        SE: '🇪 سوئد',
+        NL: '🇱 هلند',
+        FI: '🇮 فنلاند',
+        GB: '🇧 بریتانیا'
       },
       terminal: 'ترمینال v3.1',
       githubProject: 'پروژه GitHub',
@@ -1955,34 +1955,42 @@ async function 处理订阅值(请求241, 用户240 = null) {
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <title>${翻译值.title}</title>
+            <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2264%22%20height%3D%2264%22%3E%3Crect%20x%3D%22.75%22%20y%3D%22.75%22%20width%3D%2262.5%22%20height%3D%2262.5%22%20rx%3D%2214.5%22%20fill%3D%22%231d1d1f%22%20stroke%3D%22%233a3a3c%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M15%2022l11%2010-11%2010%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M33%2016.5v31%22%20stroke%3D%22%232997ff%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M40%2022l11%2010-11%2010%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 
     </head>
-    <body>
-        <div class="matrix-bg"></div>
-        <div class="matrix-code-rain" id="matrixCodeRain"></div>
-            <div class="cp-hud">
-                <span class="cp-hud-line"><span class="cp-hud-label">SYS::</span> ${翻译值.terminal}</span>
-                <span class="cp-hud-line"><span class="cp-hud-label">NODE::</span> NIGHT_CITY</span>
-                <span class="cp-hud-line"><span class="cp-hud-label">LINK::</span> SECURE / ENC</span>
+    <body class="cp-console">
+        <header class="cp-header">
+            <div class="cp-header-row">
+                <a class="cp-brand" href="#top"><svg class="cp-mark" viewBox="0 0 64 64" width="24" height="24" aria-hidden="true"><rect x=".75" y=".75" width="62.5" height="62.5" rx="14.5" fill="#1d1d1f" stroke="#3a3a3c" stroke-width="1.5"/><path d="M15 22l11 10-11 10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 16.5v31" stroke="#2997ff" stroke-width="6" stroke-linecap="round"/><path d="M40 22l11 10-11 10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>CFnew</span></a>
+                <span class="cp-slash" aria-hidden="true">/</span>
+                <span id="cpWorkerHost" class="cp-host" title="Worker"></span>
+                <div class="cp-header-meta">
+                    <label class="cp-lang"><span class="cp-visually-hidden">Language</span><select id="languageSelector" onchange="切换语言(this.value)">
+                    <option value="zh" ${!是否值236 ? 'selected' : ''}>中文</option>
+                    <option value="fa" ${是否值236 ? 'selected' : ''}>فارسی</option>
+                </select></label>
+                    <div class="cp-theme" role="group" aria-label="${是否值236 ? 'پوسته' : '外观'}"><button type="button" data-theme-set="system" aria-label="${是否值236 ? 'سیستم' : '跟随系统'}"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg></button><button type="button" data-theme-set="light" aria-label="${是否值236 ? 'روشن' : '浅色'}"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3 3l1 1M12 12l1 1M3 13l1-1M12 4l1-1"/></svg></button><button type="button" data-theme-set="dark" aria-label="${是否值236 ? 'تاریک' : '深色'}"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M13.5 9.5A5.5 5.5 0 0 1 6.5 2.5a5.5 5.5 0 1 0 7 7z"/></svg></button></div>
+                </div>
             </div>
-            <div class="cp-lang-wrapper">
-                <span class="cp-lang-tag">LANG_</span>
-                <select id="languageSelector" onchange="切换语言(this.value)">
-                    <option value="zh" ${!是否值236 ? 'selected' : ''}>🇨🇳 中文</option>
-                    <option value="fa" ${是否值236 ? 'selected' : ''}>🇮🇷 فارسی</option>
-                </select>
+        </header>
+        <nav class="cp-tabs" aria-label="${是否值236 ? 'بخش‌ها' : '页面目录'}">
+            <div class="cp-tabs-inner">
+                <a href="#secClients">${是否值236 ? 'لینک اشتراک' : '订阅链接'}</a>
+                <a href="#secStatus">${是否值236 ? 'وضعیت' : '运行状态'}</a>
+                <a href="#configCard">${是否值236 ? 'پیکربندی' : '基础配置'}</a>
+                <a href="#secPreferred">${是否值236 ? 'IP ترجیحی' : '优选地址'}</a>
+                <a href="#secAdvanced">${是否值236 ? 'پیشرفته' : '高级控制'}</a>
             </div>
-            <button type="button" id="cpFxToggle" class="cp-fx-toggle" onclick="window.切换页面特效()" title="${是否值236 ? 'تغییر افکت‌های صفحه' : '切换页面特效'}" aria-label="FX toggle">
-                <span class="cp-fx-dot" aria-hidden="true"></span>
-                <span id="cpFxLabel">FX: ON</span>
-            </button>
-        <div class="container">
+        </nav>
+        <div class="cp-shell" id="top">
+        <main class="cp-main">
             <div class="header">
-                    <h1 class="title cp-glitch" data-text="${翻译值.title}">${翻译值.title}</h1>
+                    <h1 class="title">${翻译值.title}</h1>
                     <p class="subtitle">${翻译值.subtitle}</p>
             </div>
-            <div class="card">
+            <div class="card" id="secClients">
                     <h2 class="card-title">${翻译值.selectClient}</h2>
+                    <p class="card-desc">${是否值236 ? '' : '选好客户端，订阅地址会自动复制到剪贴板。'}</p>
                 <div class="client-grid">
                     <button class="client-btn" onclick="生成客户端链接(atob('Y2xhc2g='), 'CLASH')">CLASH</button>
                     <button class="client-btn" onclick="生成客户端链接(atob('Y2xhc2g='), 'STASH')">STASH</button>
@@ -1998,29 +2006,30 @@ async function 处理订阅值(请求241, 用户240 = null) {
                 </div>
                 <div class="subscription-url" id="clientSubscriptionUrl"></div>
             </div>
-            <div class="card">
+            <div class="card" id="secStatus">
                     <h2 class="card-title">${翻译值.systemStatus}</h2>
-                <div id="systemStatus" style="margin: 20px 0; padding: 15px; background: rgba(8, 4, 28, 0.8); border: 2px solid #00f0ff; box-shadow: 0 0 20px rgba(0, 240, 255, 0.3), inset 0 0 15px rgba(0, 240, 255, 0.1); position: relative; overflow: hidden;">
-                        <div style="color: #00f0ff; margin-bottom: 15px; font-weight: bold; text-shadow: 0 0 5px #00f0ff;">[ ${翻译值.checking} ]</div>
-                        <div id="regionStatus" style="margin: 8px 0; color: #00f0ff; font-family: 'Courier New', monospace; text-shadow: 0 0 3px #00f0ff;">${翻译值.workerRegion}${翻译值.checking}</div>
-                        <div id="geoInfo" style="margin: 8px 0; color: #7aa9c4; font-family: 'Courier New', monospace; font-size: 0.9rem; text-shadow: 0 0 3px #7aa9c4;">${翻译值.detectionMethod}${翻译值.checking}</div>
-                        <div id="backupStatus" style="margin: 8px 0; color: #00f0ff; font-family: 'Courier New', monospace; text-shadow: 0 0 3px #00f0ff;">${翻译值.proxyIPStatus}${翻译值.checking}</div>
-                        <div id="currentIP" style="margin: 8px 0; color: #00f0ff; font-family: 'Courier New', monospace; text-shadow: 0 0 3px #00f0ff;">${翻译值.currentIP}${翻译值.checking}</div>
-                        <div id="echStatus" style="margin: 8px 0; color: #00f0ff; font-family: 'Courier New', monospace; text-shadow: 0 0 3px #00f0ff; font-size: 0.9rem;">ECH状态: ${翻译值.checking}</div>
-                        <div id="regionMatch" style="margin: 8px 0; color: #00f0ff; font-family: 'Courier New', monospace; text-shadow: 0 0 3px #00f0ff;">${翻译值.regionMatch}${翻译值.checking}</div>
-                        <div id="selectionLogic" style="margin: 8px 0; color: #7aa9c4; font-family: 'Courier New', monospace; font-size: 0.9rem; text-shadow: 0 0 3px #7aa9c4;">${翻译值.selectionLogic}${翻译值.selectionLogicText}</div>
+                    <p class="card-desc">${是否值236 ? '' : 'Worker 地区、ProxyIP 和 ECH 的实时检测结果。'}</p>
+                <div class="panel-box" id="systemStatus">
+                        <div id="regionStatus">${翻译值.workerRegion}${翻译值.checking}</div>
+                        <div id="geoInfo">${翻译值.detectionMethod}${翻译值.checking}</div>
+                        <div id="backupStatus">${翻译值.proxyIPStatus}${翻译值.checking}</div>
+                        <div id="currentIP">${翻译值.currentIP}${翻译值.checking}</div>
+                        <div id="echStatus">ECH状态: ${翻译值.checking}</div>
+                        <div id="regionMatch">${翻译值.regionMatch}${翻译值.checking}</div>
+                        <div id="selectionLogic">${翻译值.selectionLogic}${翻译值.selectionLogicText}</div>
                 </div>
             </div>
             <div class="card" id="configCard" style="display: none;">
                     <h2 class="card-title">${翻译值.configManagement}</h2>
-                <div id="kvStatus" style="margin-bottom: 20px; padding: 10px; background: rgba(8, 4, 28, 0.8); border: 1px solid #00f0ff; color: #00f0ff;">
+                    <p class="card-desc">${是否值236 ? '' : '改完点底部的「保存全部」，页面会自动刷新。'}</p>
+                <div class="panel-box" id="kvStatus">
                     ${翻译值.kvStatusChecking}
                 </div>
                 <div id="configContent" style="display: none;">
                     <form id="regionForm" style="margin-bottom: 20px;">
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.specifyRegion}</label>
-                            <select id="wkRegion" style="width: 100%; padding: 12px; background: rgba(0, 0, 0, 0.8); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 14px;">
+                        <div>
+                                <label class="field-label">${翻译值.specifyRegion}</label>
+                            <select id="wkRegion">
                                     <option value="">${翻译值.autoDetect}</option>
                                     <option value="HK">${翻译值.regionNames.HK}</option>
                                     <option value="US">${翻译值.regionNames.US}</option>
@@ -2033,7 +2042,7 @@ async function 处理订阅值(请求241, 用户240 = null) {
                                     <option value="FI">${翻译值.regionNames.FI}</option>
                                     <option value="GB">${翻译值.regionNames.GB}</option>
                             </select>
-                                <small id="wkRegionHint" style="color: #7aa9c4; font-size: 0.85rem; display: none;">⚠️ ${翻译值.customIPDisabledHint}</small>
+                                <small id="wkRegionHint" style="display: none;">${翻译值.customIPDisabledHint}</small>
                         </div>
                     </form>
                     <form id="otherConfigForm" style="margin-bottom: 20px;">
@@ -2044,48 +2053,48 @@ async function 处理订阅值(请求241, 用户240 = null) {
                             </label>
                             <small id="freeCpuHint">${supportsFreeCpu ? '单连接上下载合计最多 384 KiB 或 96 个数据块，超过就断开。客户端需自行重连，下载和视频可能中断。保存后对新连接生效，不能保证零超限。' : '当前内核不支持，请先更新配套内核。'}</small>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.protocolSelection}</label>
-                            <div style="padding: 15px; background: rgba(15, 3, 40, 0.6); border: 1px solid #00f0ff; border-radius: 5px;">
-                                <div style="margin-bottom: 10px;">
-                                    <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                        <input type="checkbox" id="ev" checked style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                            <span style="font-size: 1.1rem;">${翻译值.enableProtoV}</span>
+                        <div>
+                                <label class="field-label">${翻译值.protocolSelection}</label>
+                            <div class="panel-box">
+                                <div>
+                                    <label class="check" style="align-items: center;">
+                                        <input type="checkbox" id="ev" checked>
+                                            <span>${翻译值.enableProtoV}</span>
                                     </label>
                                 </div>
-                                <div style="margin-bottom: 10px;">
-                                    <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                        <input type="checkbox" id="et" style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                            <span style="font-size: 1.1rem;">${翻译值.enableProtoT}</span>
+                                <div>
+                                    <label class="check" style="align-items: center;">
+                                        <input type="checkbox" id="et">
+                                            <span>${翻译值.enableProtoT}</span>
                                     </label>
                                 </div>
-                                <div style="margin-bottom: 10px;">
-                                    <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                        <input type="checkbox" id="ex" style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                            <span style="font-size: 1.1rem;">${翻译值.enableXhttp}</span>
+                                <div>
+                                    <label class="check" style="align-items: center;">
+                                        <input type="checkbox" id="ex">
+                                            <span>${翻译值.enableXhttp}</span>
                                     </label>
                                 </div>
-                                <div style="margin-top: 15px; padding-top: 15px; border-top: 1px solid rgba(0, 240, 255, 0.3);">
-                                    <div style="margin-bottom: 10px;">
-                                        <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                            <input type="checkbox" id="ech" style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                                <span style="font-size: 1.1rem;">${翻译值.enableECH}</span>
+                                <div>
+                                    <div>
+                                        <label class="check" style="align-items: center;">
+                                            <input type="checkbox" id="ech">
+                                                <span>${翻译值.enableECH}</span>
                                         </label>
-                                        <small style="color: #7aa9c4; font-size: 0.8rem; display: block; margin-top: 5px; margin-left: 26px;">${翻译值.enableECHHint}</small>
+                                        <small>${翻译值.enableECHHint}</small>
                                     </div>
-                                    <div style="margin-top: 15px; margin-bottom: 10px;">
-                                        <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-size: 0.95rem;">${翻译值.customDNS}</label>
-                                        <input type="text" id="customDNS" placeholder="${翻译值.customDNSPlaceholder}" style="width: 100%; padding: 10px; background: rgba(0, 0, 0, 0.8); border: 1px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 13px;">
-                                        <small style="color: #7aa9c4; font-size: 0.8rem; display: block; margin-top: 5px;">${翻译值.customDNSHint}</small>
+                                    <div>
+                                        <label class="field-label">${翻译值.customDNS}</label>
+                                        <input type="text" id="customDNS" placeholder="${翻译值.customDNSPlaceholder}">
+                                        <small>${翻译值.customDNSHint}</small>
                                     </div>
-                                    <div style="margin-bottom: 10px;">
-                                        <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-size: 0.95rem;">${翻译值.customECHDomain}</label>
-                                        <input type="text" id="customECHDomain" placeholder="${翻译值.customECHDomainPlaceholder}" style="width: 100%; padding: 10px; background: rgba(0, 0, 0, 0.8); border: 1px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 13px;">
-                                        <small style="color: #7aa9c4; font-size: 0.8rem; display: block; margin-top: 5px;">${翻译值.customECHDomainHint}</small>
+                                    <div>
+                                        <label class="field-label">${翻译值.customECHDomain}</label>
+                                        <input type="text" id="customECHDomain" placeholder="${翻译值.customECHDomainPlaceholder}">
+                                        <small>${翻译值.customECHDomainHint}</small>
                                     </div>
-                                    <div style="margin-bottom: 10px;">
-                                        <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-size: 0.95rem;">${翻译值.alpn}</label>
-                                        <select id="alpn" style="width: 100%; padding: 10px; background: rgba(0, 0, 0, 0.8); border: 1px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 13px;">
+                                    <div>
+                                        <label class="field-label">${翻译值.alpn}</label>
+                                        <select id="alpn">
                                             <option value="">${翻译值.alpnDefault}</option>
                                             <option value="h3">h3</option>
                                             <option value="h2">h2</option>
@@ -2094,281 +2103,282 @@ async function 处理订阅值(请求241, 用户240 = null) {
                                             <option value="h2,http/1.1">h2,http/1.1</option>
                                             <option value="h3,h2,http/1.1">h3,h2,http/1.1</option>
                                         </select>
-                                        <small style="color: #7aa9c4; font-size: 0.8rem; display: block; margin-top: 5px;">${翻译值.alpnHint}</small>
+                                        <small>${翻译值.alpnHint}</small>
                                     </div>
                                 </div>
-                                <div style="margin-top: 15px; padding-top: 15px; border-top: 1px solid rgba(0, 240, 255, 0.3);">
-                                        <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-size: 0.95rem;">${翻译值.altPassword}</label>
-                                        <input type="text" id="tp" placeholder="${翻译值.altPasswordPlaceholder}" style="width: 100%; padding: 10px; background: rgba(0, 0, 0, 0.8); border: 1px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 13px;">
-                                        <small style="color: #7aa9c4; font-size: 0.8rem; display: block; margin-top: 5px;">${翻译值.altPasswordHint}</small>
+                                <div>
+                                        <label class="field-label">${翻译值.altPassword}</label>
+                                        <input type="text" id="tp" placeholder="${翻译值.altPasswordPlaceholder}">
+                                        <small>${翻译值.altPasswordHint}</small>
                                 </div>
-                                    <small style="color: #7aa9c4; font-size: 0.85rem; display: block; margin-top: 10px;">${翻译值.protocolHint}</small>
+                                    <small>${翻译值.protocolHint}</small>
                             </div>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.customHomepage}</label>
-                                <input type="text" id="customHomepage" placeholder="${翻译值.customHomepagePlaceholder}" style="width: 100%; padding: 12px; background: rgba(0, 0, 0, 0.8); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 14px;">
-                                <small style="color: #7aa9c4; font-size: 0.85rem;">${翻译值.customHomepageHint}</small>
+                        <div>
+                                <label class="field-label">${翻译值.customHomepage}</label>
+                                <input type="text" id="customHomepage" placeholder="${翻译值.customHomepagePlaceholder}">
+                                <small>${翻译值.customHomepageHint}</small>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.customPath}</label>
-                                <input type="text" id="customPath" placeholder="${是否值236 ? 'مثال: /mypath یا خالی بگذارید تا از UUID استفاده شود' : '例如: /mypath 或留空使用 UUID'}" style="width: 100%; padding: 12px; background: rgba(0, 0, 0, 0.8); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 14px;">
-                                <small style="color: #7aa9c4; font-size: 0.85rem;">${是否值236 ? 解码64('2YXYs9uM2LEg2KfYtNiq2LHYp9qpINiz2YHYp9ix2LTbjC4g2Kfar9ixINiu2KfZhNuMINio2q/YsNin2LHbjNivINin2LIgVVVJRCDYqNmHINi52YbZiNin2YYg2YXYs9uM2LEg2KfYs9iq2YHYp9iv2Ycg2YXbjOKAjNi02YjYry4=') : 解码64('6Ieq5a6a5LmJ6K6i6ZiF6Lev5b6E44CC55WZ56m65YiZ5L2/55SoIFVVSUQg5L2c5Li66Lev5b6E44CC')}</small>
+                        <div>
+                                <label class="field-label">${翻译值.customPath}</label>
+                                <input type="text" id="customPath" placeholder="${是否值236 ? 'مثال: /mypath یا خالی بگذارید تا از UUID استفاده شود' : '例如: /mypath 或留空使用 UUID'}">
+                                <small>${是否值236 ? 解码64('2YXYs9uM2LEg2KfYtNiq2LHYp9qpINiz2YHYp9ix2LTbjC4g2Kfar9ixINiu2KfZhNuMINio2q/YsNin2LHbjNivINin2LIgVVVJRCDYqNmHINi52YbZiNin2YYg2YXYs9uM2LEg2KfYs9iq2YHYp9iv2Ycg2YXbjOKAjNi02YjYry4=') : 解码64('6Ieq5a6a5LmJ6K6i6ZiF6Lev5b6E44CC55WZ56m65YiZ5L2/55SoIFVVSUQg5L2c5Li66Lev5b6E44CC')}</small>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.customIP}</label>
-                                <input type="text" id="customIP" placeholder="${是否值236 ? 'مثال: 1.2.3.4:443' : '例如: 1.2.3.4:443'}" style="width: 100%; padding: 12px; background: rgba(0, 0, 0, 0.8); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 14px;">
-                                <small style="color: #7aa9c4; font-size: 0.85rem;">${是否值236 ? 解码64('2KLYr9ix2LMg2Ygg2b7ZiNix2KogUHJveHlJUCDYs9mB2KfYsdi024w=') : 解码64('6Ieq5a6a5LmJUHJveHlJUOWcsOWdgOWSjOerr+WPow==')}</small>
+                        <div>
+                                <label class="field-label">${翻译值.customIP}</label>
+                                <input type="text" id="customIP" placeholder="${是否值236 ? 'مثال: 1.2.3.4:443' : '例如: 1.2.3.4:443'}">
+                                <small>${是否值236 ? 解码64('2KLYr9ix2LMg2Ygg2b7ZiNix2KogUHJveHlJUCDYs9mB2KfYsdi024w=') : 解码64('6Ieq5a6a5LmJUHJveHlJUOWcsOWdgOWSjOerr+WPow==')}</small>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.preferredIPs}</label>
-                                <textarea id="yx" rows="8" spellcheck="false" placeholder="104.16.1.1:443#日本节点&#10;[2606:4700::1111]:443#IPv6节点&#10;example.com:8443#域名节点" style="width: 100%; min-height: 180px; resize: vertical; line-height: 1.6; padding: 12px; background: rgba(0, 0, 0, 0.8); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 14px;"></textarea>
-                                <small style="color: #7aa9c4; font-size: 0.85rem;">${是否值236 ? 'فرمت: IP:پورت#نام گره یا IP:پورت (بدون # از نام پیش‌فرض استفاده می‌شود). پشتیبانی از چندین مورد، با خط جدید یا کاما جدا می‌شوند. <span style="color: #ffb400;">IP های اضافه شده از طریق API به طور خودکار در اینجا نمایش داده می‌شوند.</span>' : '格式: IP:端口#节点名称 或 IP:端口 (无#则使用默认名称)。每行一个，也支持英文逗号分隔。<span style="color: #ffb400;">API添加的IP会自动显示在这里。</span>'}</small>
+                        <div id="secPreferred">
+                                <label class="field-label">${翻译值.preferredIPs}</label>
+                                <textarea id="yx" rows="8" spellcheck="false" placeholder="104.16.1.1:443#日本节点&#10;[2606:4700::1111]:443#IPv6节点&#10;example.com:8443#域名节点" style="min-height: 180px; resize: vertical;"></textarea>
+                                <small>${是否值236 ? 'فرمت: IP:پورت#نام گره یا IP:پورت (بدون # از نام پیش‌فرض استفاده می‌شود). پشتیبانی از چندین مورد، با خط جدید یا کاما جدا می‌شوند. <span class="warn">IP های اضافه شده از طریق API به طور خودکار در اینجا نمایش داده می‌شوند.</span>' : '格式: IP:端口#节点名称 或 IP:端口 (无#则使用默认名称)。每行一个，也支持英文逗号分隔。<span class="warn">API添加的IP会自动显示在这里。</span>'}</small>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.preferredIPsURL}</label>
-                                <input type="text" id="yxURL" placeholder="${是否值236 ? 'URL منبع لیست IP ترجیحی را وارد کنید' : '输入优选IP列表来源URL'}" style="width: 100%; padding: 12px; background: rgba(0, 0, 0, 0.8); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 14px;">
-                                <small style="color: #7aa9c4; font-size: 0.85rem;">${是否值236 ? 'URL منبع لیست IP ترجیحی سفارشی، اگر خالی بگذارید از آدرس پیش‌فرض استفاده می‌شود' : '自定义优选IP列表来源URL，留空则使用默认地址'}</small>
+                        <div>
+                                <label class="field-label">${翻译值.preferredIPsURL}</label>
+                                <input type="text" id="yxURL" placeholder="${是否值236 ? 'URL منبع لیست IP ترجیحی را وارد کنید' : '输入优选IP列表来源URL'}">
+                                <small>${是否值236 ? 'URL منبع لیست IP ترجیحی سفارشی، اگر خالی بگذارید از آدرس پیش‌فرض استفاده می‌شود' : '自定义优选IP列表来源URL，留空则使用默认地址'}</small>
                         </div>
                         
-                        <div style="margin-bottom: 20px; padding: 15px; background: rgba(20, 5, 50, 0.6); border: 2px solid #7aa9c4; border-radius: 8px;">
-                            <h4 style="color: #00f0ff; margin: 0 0 15px 0; font-size: 1.1rem; text-shadow: 0 0 5px #00f0ff;">⚡ ${翻译值.latencyTest}</h4><small style="color:#7aa9c4">检测可用性；延迟按面板服务器位置测得。</small>
-                            <div style="display: flex; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; align-items: center;">
+                        <div class="panel-box">
+                            <h4 class="section-head">${翻译值.latencyTest}</h4><small>检测可用性；延迟按面板服务器位置测得。</small>
+                            <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
                                 <div style="min-width: 120px;">
-                                    <label style="display: block; margin-bottom: 5px; color: #00f0ff; font-size: 0.9rem;">${翻译值.ipSource}</label>
-                                    <select id="ipSourceSelect" style="width: 100%; padding: 10px; background: rgba(0, 0, 0, 0.8); border: 1px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 13px; cursor: pointer;">
+                                    <label class="field-label">${翻译值.ipSource}</label>
+                                    <select id="ipSourceSelect">
                                         <option value="manual">${翻译值.manualInput}</option>
                                         <option value="cfRandom">${翻译值.cfRandomIP}</option>
                                         <option value="urlFetch">${翻译值.urlFetch}</option>
                                     </select>
                                 </div>
                                 <div style="width: 100px;">
-                                    <label style="display: block; margin-bottom: 5px; color: #00f0ff; font-size: 0.9rem;">${翻译值.latencyTestPort}</label>
-                                    <input type="number" id="latencyTestPort" value="443" min="1" max="65535" style="width: 100%; padding: 10px; background: rgba(0, 0, 0, 0.8); border: 1px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 13px;">
+                                    <label class="field-label">${翻译值.latencyTestPort}</label>
+                                    <input type="number" id="latencyTestPort" value="443" min="1" max="65535">
                                 </div>
-                                <div id="randomCountDiv" style="width: 100px; display: none;">
-                                    <label style="display: block; margin-bottom: 5px; color: #00f0ff; font-size: 0.9rem;">${翻译值.randomCount}</label>
-                                    <input type="number" id="randomIPCount" value="20" min="1" max="100" style="width: 100%; padding: 10px; background: rgba(0, 0, 0, 0.8); border: 1px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 13px;">
+                                <div id="randomCountDiv" style="display: none; width: 100px;">
+                                    <label class="field-label">${翻译值.randomCount}</label>
+                                    <input type="number" id="randomIPCount" value="20" min="1" max="100">
                                 </div>
                                 <div style="width: 80px;">
-                                    <label style="display: block; margin-bottom: 5px; color: #00f0ff; font-size: 0.9rem;">${是否值236 ? 'رشته‌ها' : '线程'}</label>
-                                    <input type="number" id="testThreads" value="5" min="1" max="50" style="width: 100%; padding: 10px; background: rgba(0, 0, 0, 0.8); border: 1px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 13px;">
+                                    <label class="field-label">${是否值236 ? 'رشته‌ها' : '线程'}</label>
+                                    <input type="number" id="testThreads" value="5" min="1" max="50">
                                 </div>
                             </div>
-                            <div id="manualInputDiv" style="margin-bottom: 10px;">
-                                <label style="display: block; margin-bottom: 5px; color: #00f0ff; font-size: 0.9rem;">${翻译值.latencyTestIP}</label>
-                                <input type="text" id="latencyTestInput" placeholder="${翻译值.latencyTestIPPlaceholder}" style="width: 100%; padding: 10px; background: rgba(0, 0, 0, 0.8); border: 1px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 13px;">
+                            <div id="manualInputDiv">
+                                <label class="field-label">${翻译值.latencyTestIP}</label>
+                                <input type="text" id="latencyTestInput" placeholder="${翻译值.latencyTestIPPlaceholder}">
                             </div>
-                            <div id="urlFetchDiv" style="margin-bottom: 10px; display: none;">
-                                <label style="display: block; margin-bottom: 5px; color: #00f0ff; font-size: 0.9rem;">${翻译值.fetchURL}</label>
+                            <div id="urlFetchDiv" style="display: none;">
+                                <label class="field-label">${翻译值.fetchURL}</label>
                                 <div style="display: flex; gap: 8px;">
-                                    <input type="text" id="fetchURLInput" placeholder="${翻译值.fetchURLPlaceholder}" style="flex: 1; padding: 10px; background: rgba(0, 0, 0, 0.8); border: 1px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 13px;">
-                                    <button type="button" id="fetchIPBtn" style="background: rgba(0, 200, 255, 0.2); border: 1px solid #00aaff; padding: 8px 16px; color: #00aaff; font-family: 'Courier New', monospace; cursor: pointer; white-space: nowrap;">⬇ ${翻译值.fetchIP}</button>
+                                    <input type="text" id="fetchURLInput" placeholder="${翻译值.fetchURLPlaceholder}" style="flex: 1; flex: 1;">
+                                    <button class="btn" type="button" id="fetchIPBtn">${翻译值.fetchIP}</button>
                                 </div>
                             </div>
-                            <div id="cfRandomDiv" style="margin-bottom: 10px; display: none;">
-                                <button type="button" id="generateCFIPBtn" style="background: rgba(0, 240, 255, 0.15); border: 1px solid #00f0ff; padding: 10px 20px; color: #00f0ff; font-family: 'Courier New', monospace; cursor: pointer; width: 100%; transition: all 0.3s;">🎲 ${翻译值.generateIP}</button>
+                            <div id="cfRandomDiv" style="display: none;">
+                                <button class="btn" type="button" id="generateCFIPBtn">${翻译值.generateIP}</button>
                             </div>
-                            <div style="display: flex; gap: 10px; margin-bottom: 15px;">
-                                <button type="button" id="startLatencyTest" style="background: rgba(0, 240, 255, 0.2); border: 1px solid #00f0ff; padding: 8px 16px; color: #00f0ff; font-family: 'Courier New', monospace; cursor: pointer; transition: all 0.3s;">▶ ${翻译值.startTest}</button>
-                                <button type="button" id="stopLatencyTest" style="background: rgba(255, 0, 0, 0.2); border: 1px solid #ff3860; padding: 8px 16px; color: #ff3860; font-family: 'Courier New', monospace; cursor: pointer; display: none; transition: all 0.3s;">⏹ ${翻译值.stopTest}</button>
+                            <div style="display: flex; gap: 10px;">
+                                <button class="btn" type="button" id="startLatencyTest">${翻译值.startTest}</button>
+                                <button class="btn btn-danger" type="button" id="stopLatencyTest" style="display: none;">${翻译值.stopTest}</button>
                             </div>
-                            <div id="latencyTestStatus" style="color: #7aa9c4; font-size: 0.9rem; margin-bottom: 10px; display: none;"></div>
+                            <div id="latencyTestStatus" style="display: none;"></div>
                             <div id="latencyTestResults" style="max-height: 250px; overflow-y: auto; display: none;">
-                                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
-                                    <span style="color: #00f0ff; font-weight: bold;">${翻译值.testResult}</span>
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <span>${翻译值.testResult}</span>
                                     <div style="display: flex; gap: 8px;">
-                                        <button type="button" id="selectAllResults" style="background: transparent; border: 1px solid #7aa9c4; padding: 4px 10px; color: #7aa9c4; font-size: 0.8rem; cursor: pointer;">${翻译值.selectAll}</button>
-                                        <button type="button" id="deselectAllResults" style="background: transparent; border: 1px solid #7aa9c4; padding: 4px 10px; color: #7aa9c4; font-size: 0.8rem; cursor: pointer;">${翻译值.deselectAll}</button>
+                                        <button class="btn btn-sm" type="button" id="selectAllResults">${翻译值.selectAll}</button>
+                                        <button class="btn btn-sm" type="button" id="deselectAllResults">${翻译值.deselectAll}</button>
                                     </div>
                                 </div>
-                                <div id="cityFilterContainer" style="margin-bottom: 10px; padding: 10px; background: rgba(15, 3, 40, 0.6); border: 1px solid #7aa9c4; border-radius: 4px; display: none;">
-                                    <div style="margin-bottom: 8px;">
-                                        <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff; font-size: 0.9rem;">
-                                            <input type="radio" name="cityFilterMode" value="all" checked style="margin-right: 6px; width: 16px; height: 16px; cursor: pointer;">
+                                <div id="cityFilterContainer" style="display: none;">
+                                    <div>
+                                        <label class="check" style="align-items: center;">
+                                            <input type="radio" name="cityFilterMode" value="all" checked>
                                             <span>${是否值236 ? '全部城市' : '全部城市'}</span>
                                         </label>
-                                        <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff; font-size: 0.9rem; margin-left: 15px;">
-                                            <input type="radio" name="cityFilterMode" value="fastest10" style="margin-right: 6px; width: 16px; height: 16px; cursor: pointer;">
+                                        <label class="check" style="align-items: center;">
+                                            <input type="radio" name="cityFilterMode" value="fastest10">
                                             <span>${是否值236 ? '只选择最快的10个' : '只选择最快的10个'}</span>
                                         </label>
                                     </div>
-                                    <div id="cityCheckboxesContainer" style="display: flex; flex-wrap: wrap; gap: 8px; max-height: 80px; overflow-y: auto; padding: 5px;"></div>
+                                    <div id="cityCheckboxesContainer" style="display: flex; flex-wrap: wrap; gap: 8px; max-height: 80px; overflow-y: auto;"></div>
                                 </div>
-                                <div id="latencyResultsList" style="background: rgba(0, 0, 0, 0.5); border: 1px solid #004400; border-radius: 4px; padding: 10px;"></div>
-                                <div style="margin-top: 10px; display: flex; gap: 10px;">
-                                    <button type="button" id="overwriteSelectedToYx" style="flex: 1; background: rgba(0, 220, 130, 0.3); border: 1px solid #00f0ff; padding: 10px 20px; color: #00f0ff; font-family: 'Courier New', monospace; font-weight: bold; cursor: pointer; transition: all 0.3s;">${是否值236 ? '覆盖添加' : '覆盖添加'}</button>
-                                    <button type="button" id="appendSelectedToYx" style="flex: 1; background: rgba(0, 178, 110, 0.3); border: 1px solid #7aa9c4; padding: 10px 20px; color: #7aa9c4; font-family: 'Courier New', monospace; font-weight: bold; cursor: pointer; transition: all 0.3s;">${是否值236 ? '追加添加' : '追加添加'}</button>
+                                <div class="panel-box" id="latencyResultsList"></div>
+                                <div style="display: flex; gap: 10px;">
+                                    <button class="btn btn-primary" type="button" id="overwriteSelectedToYx" style="flex: 1;">${是否值236 ? '覆盖添加' : '覆盖添加'}</button>
+                                    <button class="btn" type="button" id="appendSelectedToYx" style="flex: 1;">${是否值236 ? '追加添加' : '追加添加'}</button>
                                 </div>
                             </div>
                         </div>
 
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.socks5Config}</label>
-                                <input type="text" id="socksConfig" placeholder="${是否值236 ? 解码64('2YXYq9in2YQ6IHVzZXI6cGFzc0Bob3N0OnBvcnQg24zYpyBodHRwOi8vdXNlcjpwYXNzQGhvc3Q6cG9ydA==') : 解码64('5L6L5aaCOiB1c2VyOnBhc3NAaG9zdDpwb3J0IOaIliBodHRwOi8vdXNlcjpwYXNzQGhvc3Q6cG9ydA==')}" style="width: 100%; padding: 12px; background: rgba(0, 0, 0, 0.8); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 14px;">
-                                <small style="color: #7aa9c4; font-size: 0.85rem;">${是否值236 ? 解码64('2KLYr9ix2LMg2b7YsdmI2qnYs9uMINiu2LHZiNis24wg2KjYsdin24wg2KfZhtiq2YLYp9mEINiq2YXYp9mFINiq2LHYp9mB24zaqSDYrtix2YjYrNuMLiDYqNiv2YjZhiDZvtuM2LTZiNmG2K8g2KjZhyDYtdmI2LHYqiBzNSDYr9ixINmG2LjYsSDar9ix2YHYqtmHINmF24zigIzYtNmI2K8=') : 解码64('5Ye656uZ5Luj55CG5Zyw5Z2A77yM55So5LqO6L2s5Y+R5omA5pyJ5Ye656uZ5rWB6YeP44CC5LiN5YaZ5YmN57yA6buY6K6k5oyJIHM1IOWkhOeQhg==')}</small>
+                        <div>
+                                <label class="field-label">${翻译值.socks5Config}</label>
+                                <input type="text" id="socksConfig" placeholder="${是否值236 ? 解码64('2YXYq9in2YQ6IHVzZXI6cGFzc0Bob3N0OnBvcnQg24zYpyBodHRwOi8vdXNlcjpwYXNzQGhvc3Q6cG9ydA==') : 解码64('5L6L5aaCOiB1c2VyOnBhc3NAaG9zdDpwb3J0IOaIliBodHRwOi8vdXNlcjpwYXNzQGhvc3Q6cG9ydA==')}">
+                                <small>${是否值236 ? 解码64('2KLYr9ix2LMg2b7YsdmI2qnYs9uMINiu2LHZiNis24wg2KjYsdin24wg2KfZhtiq2YLYp9mEINiq2YXYp9mFINiq2LHYp9mB24zaqSDYrtix2YjYrNuMLiDYqNiv2YjZhiDZvtuM2LTZiNmG2K8g2KjZhyDYtdmI2LHYqiBzNSDYr9ixINmG2LjYsSDar9ix2YHYqtmHINmF24zigIzYtNmI2K8=') : 解码64('5Ye656uZ5Luj55CG5Zyw5Z2A77yM55So5LqO6L2s5Y+R5omA5pyJ5Ye656uZ5rWB6YeP44CC5LiN5YaZ5YmN57yA6buY6K6k5oyJIHM1IOWkhOeQhg==')}</small>
                         </div>
                     </form>
 
-                    <h3 style="color: #00f0ff; margin: 20px 0 15px 0; font-size: 1.2rem;">${翻译值.advancedControl}</h3>
+                    <h3 class="section-head" id="secAdvanced">${翻译值.advancedControl}</h3>
                     <form id="advancedConfigForm" style="margin-bottom: 20px;">
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.subscriptionConverter}</label>
-                                <input type="text" id="scu" placeholder="${翻译值.subscriptionConverterPlaceholder}" style="width: 100%; padding: 12px; background: rgba(0, 0, 0, 0.8); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 14px;">
-                                <small style="color: #7aa9c4; font-size: 0.85rem;">${翻译值.subscriptionConverterHint}</small>
+                        <div>
+                                <label class="field-label">${翻译值.subscriptionConverter}</label>
+                                <input type="text" id="scu" placeholder="${翻译值.subscriptionConverterPlaceholder}">
+                                <small>${翻译值.subscriptionConverterHint}</small>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.builtinPreferred}</label>
-                            <div style="padding: 15px; background: rgba(15, 3, 40, 0.6); border: 1px solid #00f0ff; border-radius: 5px;">
-                                <div style="margin-bottom: 10px;">
-                                    <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                        <input type="checkbox" id="ena" style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                            <span style="font-size: 1.1rem;">${翻译值.enableNativeAddress}</span>
+                        <div>
+                                <label class="field-label">${翻译值.builtinPreferred}</label>
+                            <div class="panel-box">
+                                <div>
+                                    <label class="check" style="align-items: center;">
+                                        <input type="checkbox" id="ena">
+                                            <span>${翻译值.enableNativeAddress}</span>
                                     </label>
                                 </div>
-                                <div style="margin-bottom: 10px;">
-                                    <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                        <input type="checkbox" id="epd" checked style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                            <span style="font-size: 1.1rem;">${翻译值.enablePreferredDomain}</span>
+                                <div>
+                                    <label class="check" style="align-items: center;">
+                                        <input type="checkbox" id="epd" checked>
+                                            <span>${翻译值.enablePreferredDomain}</span>
                                     </label>
                                 </div>
-                                <div style="margin-bottom: 10px;">
-                                    <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                        <input type="checkbox" id="epi" checked style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                            <span style="font-size: 1.1rem;">${翻译值.enablePreferredIP}</span>
+                                <div>
+                                    <label class="check" style="align-items: center;">
+                                        <input type="checkbox" id="epi" checked>
+                                            <span>${翻译值.enablePreferredIP}</span>
                                     </label>
                                 </div>
-                                <div style="margin-bottom: 10px;">
-                                    <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                        <input type="checkbox" id="egi" checked style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                            <span style="font-size: 1.1rem;">${翻译值.enableGitHubPreferred}</span>
+                                <div>
+                                    <label class="check" style="align-items: center;">
+                                        <input type="checkbox" id="egi" checked>
+                                            <span>${翻译值.enableGitHubPreferred}</span>
                                     </label>
                                 </div>
-                                    <small style="color: #7aa9c4; font-size: 0.85rem; display: block; margin-top: 10px;">${翻译值.builtinPreferredHint}</small>
+                                    <small>${翻译值.builtinPreferredHint}</small>
                             </div>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.jkSection}</label>
-                            <div style="padding: 15px; background: rgba(15, 3, 40, 0.6); border: 1px solid #00f0ff; border-radius: 5px;">
-                                <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                    <input type="checkbox" id="jk" style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                        <span style="font-size: 1.1rem;">${翻译值.jkEnable}</span>
+                        <div>
+                                <label class="field-label">${翻译值.jkSection}</label>
+                            <div class="panel-box">
+                                <label class="check" style="align-items: center;">
+                                    <input type="checkbox" id="jk">
+                                        <span>${翻译值.jkEnable}</span>
                                 </label>
-                                    <small style="color: #7aa9c4; font-size: 0.85rem; display: block; margin-top: 10px;">${翻译值.jkHint}</small>
+                                    <small>${翻译值.jkHint}</small>
                             </div>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">优选IP筛选设置</label>
-                            <div style="padding: 15px; background: rgba(15, 3, 40, 0.6); border: 1px solid #00f0ff; border-radius: 5px;">
-                                <div style="margin-bottom: 15px;">
-                                    <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">IP版本选择</label>
+                        <div>
+                                <label class="field-label">优选IP筛选设置</label>
+                            <div class="panel-box">
+                                <div>
+                                    <label class="field-label">IP版本选择</label>
                                     <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-                                        <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                            <input type="checkbox" id="ipv4Enabled" checked style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                            <span style="font-size: 1rem;">IPv4</span>
+                                        <label class="check" style="align-items: center;">
+                                            <input type="checkbox" id="ipv4Enabled" checked>
+                                            <span>IPv4</span>
                                         </label>
-                                        <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                            <input type="checkbox" id="ipv6Enabled" checked style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                            <span style="font-size: 1rem;">IPv6</span>
+                                        <label class="check" style="align-items: center;">
+                                            <input type="checkbox" id="ipv6Enabled" checked>
+                                            <span>IPv6</span>
                                         </label>
                                     </div>
                                 </div>
-                                <div style="margin-bottom: 10px;">
-                                    <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">运营商选择</label>
+                                <div>
+                                    <label class="field-label">运营商选择</label>
                                     <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-                                        <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                            <input type="checkbox" id="ispMobile" checked style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                            <span style="font-size: 1rem;">移动</span>
+                                        <label class="check" style="align-items: center;">
+                                            <input type="checkbox" id="ispMobile" checked>
+                                            <span>移动</span>
                                         </label>
-                                        <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                            <input type="checkbox" id="ispUnicom" checked style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                            <span style="font-size: 1rem;">联通</span>
+                                        <label class="check" style="align-items: center;">
+                                            <input type="checkbox" id="ispUnicom" checked>
+                                            <span>联通</span>
                                         </label>
-                                        <label style="display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff;">
-                                            <input type="checkbox" id="ispTelecom" checked style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                                            <span style="font-size: 1rem;">电信</span>
+                                        <label class="check" style="align-items: center;">
+                                            <input type="checkbox" id="ispTelecom" checked>
+                                            <span>电信</span>
                                         </label>
                                     </div>
                                 </div>
-                                    <small style="color: #7aa9c4; font-size: 0.85rem; display: block; margin-top: 10px;">选择要使用的IP版本和运营商，未选中的将被过滤</small>
+                                    <small>选择要使用的IP版本和运营商，未选中的将被过滤</small>
                             </div>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.allowAPIManagement}</label>
-                            <select id="apiEnabled" style="width: 100%; padding: 12px; background: rgba(0, 0, 0, 0.8); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 14px;">
+                        <div>
+                                <label class="field-label">${翻译值.allowAPIManagement}</label>
+                            <select id="apiEnabled">
                                     <option value="">${翻译值.apiEnabledDefault}</option>
                                     <option value="yes">${翻译值.apiEnabledYes}</option>
                             </select>
-                                <small style="color: #ffb400; font-size: 0.85rem;">${翻译值.apiEnabledHint}</small>
+                                <small class="hint-warn">${翻译值.apiEnabledHint}</small>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.regionMatching}</label>
-                            <select id="regionMatching" style="width: 100%; padding: 12px; background: rgba(0, 0, 0, 0.8); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 14px;">
+                        <div>
+                                <label class="field-label">${翻译值.regionMatching}</label>
+                            <select id="regionMatching">
                                     <option value="">${翻译值.regionMatchingDefault}</option>
                                     <option value="no">${翻译值.regionMatchingNo}</option>
                             </select>
-                                <small style="color: #7aa9c4; font-size: 0.85rem;">${翻译值.regionMatchingHint}</small>
+                                <small>${翻译值.regionMatchingHint}</small>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.downgradeControl}</label>
-                            <select id="downgradeControl" style="width: 100%; padding: 12px; background: rgba(0, 0, 0, 0.8); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 14px;">
+                        <div>
+                                <label class="field-label">${翻译值.downgradeControl}</label>
+                            <select id="downgradeControl">
                                     <option value="">${翻译值.downgradeControlDefault}</option>
                                     <option value="no">${翻译值.downgradeControlNo}</option>
                                     <option value="only">${翻译值.downgradeControlOnly}</option>
                             </select>
-                                <small style="color: #7aa9c4; font-size: 0.85rem;">${翻译值.downgradeControlHint}</small>
+                                <small>${翻译值.downgradeControlHint}</small>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.tlsControl}</label>
-                            <select id="portControl" style="width: 100%; padding: 12px; background: rgba(0, 0, 0, 0.8); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 14px;">
+                        <div>
+                                <label class="field-label">${翻译值.tlsControl}</label>
+                            <select id="portControl">
                                     <option value="">${翻译值.tlsControlDefault}</option>
                                     <option value="yes">${翻译值.tlsControlYes}</option>
                             </select>
-                                <small style="color: #7aa9c4; font-size: 0.85rem;">${翻译值.tlsControlHint}</small>
+                                <small>${翻译值.tlsControlHint}</small>
                         </div>
-                        <div style="margin-bottom: 15px;">
-                                <label style="display: block; margin-bottom: 8px; color: #00f0ff; font-weight: bold; text-shadow: 0 0 3px #00f0ff;">${翻译值.preferredControl}</label>
-                            <select id="preferredControl" style="width: 100%; padding: 12px; background: rgba(0, 0, 0, 0.8); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Courier New', monospace; font-size: 14px;">
+                        <div>
+                                <label class="field-label">${翻译值.preferredControl}</label>
+                            <select id="preferredControl">
                                     <option value="">${翻译值.preferredControlDefault}</option>
                                     <option value="yes">${翻译值.preferredControlYes}</option>
                             </select>
-                                <small style="color: #7aa9c4; font-size: 0.85rem;">${翻译值.preferredControlHint}</small>
+                                <small>${翻译值.preferredControlHint}</small>
                         </div>
                     </form>
-                    <div id="currentConfig" style="background: rgba(0, 0, 0, 0.9); border: 1px solid #00f0ff; padding: 15px; margin: 10px 0; font-family: 'Courier New', monospace; color: #00f0ff;">
+                    <div class="panel-box" id="currentConfig">
                             ${翻译值.loading}
                     </div>
-                    <div id="pathTypeInfo" style="background: rgba(15, 3, 40, 0.7); border: 1px solid #00f0ff; padding: 15px; margin: 10px 0; font-family: 'Courier New', monospace; color: #00f0ff;">
-                            <div style="font-weight: bold; margin-bottom: 8px; color: #00ff9d; text-shadow: 0 0 5px #00ff9d;">${翻译值.currentConfig}</div>
+                    <div class="panel-box" id="pathTypeInfo">
+                            <div>${翻译值.currentConfig}</div>
                             <div id="pathTypeStatus">${翻译值.checking}</div>
                     </div>
                 </div>
-                <div id="statusMessage" style="display: none; padding: 10px; margin: 10px 0; border: 1px solid #00f0ff; background: rgba(8, 4, 28, 0.8); color: #00f0ff; text-shadow: 0 0 5px #00f0ff;"></div>
+                <div id="statusMessage" style="display: none;"></div>
             </div>
             
-            <div class="card">
+            <div class="card" id="secLinks">
                     <h2 class="card-title">${翻译值.relatedLinks}</h2>
-                <div style="text-align: center; margin: 20px 0;">
-                        <a href="https://github.com/byJoey/cfnew" target="_blank" style="color: #00f0ff; text-decoration: none; margin: 0 20px; font-size: 1.2rem; text-shadow: 0 0 5px #00f0ff;">${翻译值.githubProject}</a>
-                        <a href="https://github.com/byJoey/yx-tools/releases/" target="_blank" rel="noopener noreferrer" style="color: #00f0ff; text-decoration: none; margin: 0 20px; font-size: 1.2rem; text-shadow: 0 0 5px #00f0ff;">${翻译值.优选工具}</a>
-                    <a href="https://www.youtube.com/@joeyblog" target="_blank" style="color: #00f0ff; text-decoration: none; margin: 0 20px; font-size: 1.2rem; text-shadow: 0 0 5px #00f0ff;">YouTube @joeyblog</a>
+                <div>
+                        <a href="https://github.com/byJoey/cfnew" target="_blank">${翻译值.githubProject}</a>
+                        <a href="https://github.com/byJoey/yx-tools/releases/" target="_blank" rel="noopener noreferrer">${翻译值.优选工具}</a>
+                    <a href="https://www.youtube.com/@joeyblog" target="_blank">YouTube @joeyblog</a>
                 </div>
             </div>
+        </main>
         </div>
         <div id="cpToastStack" class="cp-toast-stack" aria-live="polite" aria-atomic="false"></div>
         <div id="cpActionStatus" class="cp-action-status" role="status" aria-live="polite"></div>
         <div id="cpActionBar" class="cp-action-bar" role="toolbar" aria-label="${翻译值.configManagement}">
             <button type="button" id="cpBtnSaveAll" class="cp-fab-save" title="${是否值236 ? 'ذخیره همه تنظیمات' : '保存所有配置 (Ctrl+S)'}">
-                <span class="cp-fab-icon">▣</span>
-                <span>${是否值236 ? 'ذخیره همه' : '保 存 全 部'}</span>
+                <span class="cp-fab-icon"></span>
+                <span>${是否值236 ? 'ذخیره همه' : '保存全部'}</span>
                 <span class="cp-fab-dot" aria-hidden="true"></span>
             </button>
             <button type="button" id="cpBtnRefresh" class="cp-action-btn" data-tip="${翻译值.refreshConfig}" aria-label="${翻译值.refreshConfig}">
-                <span aria-hidden="true">↻</span>
+                <span aria-hidden="true"></span>
                 <span class="cp-btn-label">${翻译值.refreshConfig}</span>
             </button>
             <button type="button" id="cpBtnReset" class="cp-action-btn cp-action-btn-danger" data-tip="${翻译值.resetConfig}" aria-label="${翻译值.resetConfig}">
-                <span aria-hidden="true">⌫</span>
+                <span aria-hidden="true"></span>
                 <span class="cp-btn-label">${翻译值.resetConfig}</span>
             </button>
         </div>
@@ -2456,16 +2466,16 @@ window.显示提示 = function (消息20202, 类型20201, 本地值20200) {
   var 堆栈 = document.getElementById('cpToastStack');
   if (!堆栈) return;
   var 类型映射 = {
-    success: '✓',
-    info: '⌬',
-    warn: '⚠',
-    error: '✕'
+    success: '',
+    info: 'i',
+    warn: '',
+    error: ''
   };
   var 标题映射 = {
-    success: 'SUCCESS',
-    info: 'INFO',
-    warn: 'WARN',
-    error: 'ERROR'
+    success: '已完成',
+    info: '提示',
+    warn: '注意',
+    error: '出错'
   };
   类型20201 = 类型映射[类型20201] ? 类型20201 : 'success';
   var 持续时间 = 本地值20200.duration || 3200;
@@ -2489,7 +2499,7 @@ window.显示提示 = function (消息20202, 类型20201, 本地值20200) {
   关闭.type = 'button';
   关闭.className = 'cp-toast-close';
   关闭.setAttribute('aria-label', 'close');
-  关闭.textContent = '✕';
+  关闭.textContent = '';
   提示.appendChild(图标);
   提示.appendChild(主体);
   提示.appendChild(关闭);
@@ -2680,7 +2690,7 @@ function 创建矩阵雨() {
   const 矩阵值 = document.getElementById('matrixCodeRain');
   if (!矩阵值) return;
   const 赛博字符列表 = '01アイウエオカキクケコサシスセソタチツテトナニヌネノ$%#@!?<>+=ABCDEF';
-  const 调色板 = ['#00f0ff', '#ff2bd6', '#a347ff', '#00ff9d'];
+  const 调色板 = ['var(--accent)', '#ff2bd6', '#a347ff', 'var(--ok)'];
   const 列数 = Math.floor(window.innerWidth / 20);
   for (let 索引值20184 = 0; 索引值20184 < 列数; 索引值20184++) {
     const 列20183 = document.createElement('div');
@@ -2710,7 +2720,7 @@ function 创建矩阵雨() {
           const 目标20181 = 字符列表[Math.floor(Math.random() * 字符列表.length)];
           const 本地值20180 = 目标20181.style.color;
           目标20181.style.color = '#ffffff';
-          目标20181.style.textShadow = '0 0 10px #ffffff, 0 0 18px #00f0ff';
+          目标20181.style.textShadow = '0 0 10px #ffffff, 0 0 18px var(--accent)';
           setTimeout(function () {
             目标20181.style.color = 本地值20180;
             目标20181.style.textShadow = '';
@@ -2755,16 +2765,16 @@ async function 检查系统状态() {
         regionMatch: '地区匹配: ',
         regionNames: {
           'CF': '${解码64('8J+MkCDlrpjmlrnnm7Tov54=')}',
-          'HK': '🇭🇰 香港',
-          'US': '🇺🇸 美国',
-          'SG': '🇸🇬 新加坡',
-          'JP': '🇯🇵 日本',
-          'KR': '🇰🇷 韩国',
-          'DE': '🇩🇪 德国',
-          'SE': '🇸🇪 瑞典',
-          'NL': '🇳🇱 荷兰',
-          'FI': '🇫🇮 芬兰',
-          'GB': '🇬🇧 英国'
+          'HK': '🇰 香港',
+          'US': '🇸 美国',
+          'SG': '🇬 新加坡',
+          'JP': '🇵 日本',
+          'KR': '🇷 韩国',
+          'DE': '🇪 德国',
+          'SE': '🇪 瑞典',
+          'NL': '🇱 荷兰',
+          'FI': '🇮 芬兰',
+          'GB': '🇧 英国'
         },
         customIPMode: '${解码64('6Ieq5a6a5LmJUHJveHlJUOaooeW8jyAocOWPmOmHj+WQr+eUqCk=')}',
         customIPModeDesc: '自定义IP模式 (已禁用地区匹配)',
@@ -2787,17 +2797,17 @@ async function 检查系统状态() {
         currentIP: 'IP فعلی: ',
         regionMatch: 'تطبیق منطقه: ',
         regionNames: {
-          'CF': '🌐 مستقیم رسمی',
-          'HK': '🇭🇰 هنگ کنگ',
-          'US': '🇺🇸 آمریکا',
-          'SG': '🇸🇬 سنگاپور',
-          'JP': '🇯🇵 ژاپن',
-          'KR': '🇰🇷 کره جنوبی',
-          'DE': '🇩🇪 آلمان',
-          'SE': '🇸🇪 سوئد',
-          'NL': '🇳🇱 هلند',
-          'FI': '🇫🇮 فنلاند',
-          'GB': '🇬🇧 بریتانیا'
+          'CF': 'مستقیم رسمی',
+          'HK': '🇰 هنگ کنگ',
+          'US': '🇸 آمریکا',
+          'SG': '🇬 سنگاپور',
+          'JP': '🇵 ژاپن',
+          'KR': '🇷 کره جنوبی',
+          'DE': '🇪 آلمان',
+          'SE': '🇪 سوئد',
+          'NL': '🇱 هلند',
+          'FI': '🇮 فنلاند',
+          'GB': '🇧 بریتانیا'
         },
         customIPMode: '${解码64('2K3Yp9mE2KogUHJveHlJUCDYs9mB2KfYsdi024wgKNmF2KrYutuM2LEgcCDZgdi52KfZhCDYp9iz2Kop')}',
         customIPModeDesc: 'حالت IP سفارشی (تطبیق منطقه غیرفعال است)',
@@ -2827,43 +2837,43 @@ async function 检查系统状态() {
 
         // 获取自定义IP的详细信息
         const 自定义地址值 = 数据20167.ci || 翻译值20170.unknown;
-        值值20179.innerHTML = 翻译值20170.detectionMethod + '<span style="color: #ffb400;">⚙️ ' + 翻译值20170.customIPMode + '</span>';
-        地区状态.innerHTML = 翻译值20170.workerRegion + '<span style="color: #ffb400;">🔧 ' + 翻译值20170.customIPModeDesc + '</span>';
+        值值20179.innerHTML = 翻译值20170.detectionMethod + '<span style="color: var(--warn);">' + 翻译值20170.customIPMode + '</span>';
+        地区状态.innerHTML = 翻译值20170.workerRegion + '<span style="color: var(--warn);">' + 翻译值20170.customIPModeDesc + '</span>';
 
         // 显示自定义IP配置状态，包含具体IP
-        if (备用状态) 备用状态.innerHTML = 翻译值20170.proxyIPStatus + '<span style="color: #ffb400;">🔧 ' + 翻译值20170.usingCustomProxyIP + 自定义地址值 + '</span>';
-        if (当前地址) 当前地址.innerHTML = 翻译值20170.currentIP + '<span style="color: #ffb400;">✅ ' + 自定义地址值 + 翻译值20170.customIPConfig + '</span>';
-        if (地区值) 地区值.innerHTML = 翻译值20170.regionMatch + '<span style="color: #ffb400;">⚠️ ' + 翻译值20170.customIPModeDisabled + '</span>';
+        if (备用状态) 备用状态.innerHTML = 翻译值20170.proxyIPStatus + '<span style="color: var(--warn);">' + 翻译值20170.usingCustomProxyIP + 自定义地址值 + '</span>';
+        if (当前地址) 当前地址.innerHTML = 翻译值20170.currentIP + '<span style="color: var(--warn);">' + 自定义地址值 + 翻译值20170.customIPConfig + '</span>';
+        if (地区值) 地区值.innerHTML = 翻译值20170.regionMatch + '<span style="color: var(--warn);">' + 翻译值20170.customIPModeDisabled + '</span>';
         return; // 提前返回，不执行后续的地区匹配逻辑
       } else if (数据20167.detectionMethod === '手动指定地区' || 数据20167.detectionMethod === 'تعیین منطقه دستی') {
         是否手动地区值 = true;
         值地区20169 = 数据20167.region;
-        值值20179.innerHTML = 翻译值20170.detectionMethod + '<span style="color: #00b380;">' + 翻译值20170.manualRegion + '</span>';
-        地区状态.innerHTML = 翻译值20170.workerRegion + '<span style="color: #00ff9d;">🎯 ' + 翻译值20170.regionNames[值地区20169] + 翻译值20170.manualRegionDesc + '</span>';
+        值值20179.innerHTML = 翻译值20170.detectionMethod + '<span style="color: var(--ok);">' + 翻译值20170.manualRegion + '</span>';
+        地区状态.innerHTML = 翻译值20170.workerRegion + '<span style="color: var(--ok);">' + 翻译值20170.regionNames[值地区20169] + 翻译值20170.manualRegionDesc + '</span>';
 
         // 显示配置状态而不是检测状态
-        if (备用状态) 备用状态.innerHTML = 翻译值20170.proxyIPStatus + '<span style="color: #00ff9d;">✅ ' + 翻译值20170.proxyIPAvailable + '</span>';
-        if (当前地址) 当前地址.innerHTML = 翻译值20170.currentIP + '<span style="color: #00ff9d;">✅ ' + 翻译值20170.smartSelection + '</span>';
-        if (地区值) 地区值.innerHTML = 翻译值20170.regionMatch + '<span style="color: #00ff9d;">✅ ' + 翻译值20170.sameRegionIP + '</span>';
+        if (备用状态) 备用状态.innerHTML = 翻译值20170.proxyIPStatus + '<span style="color: var(--ok);">' + 翻译值20170.proxyIPAvailable + '</span>';
+        if (当前地址) 当前地址.innerHTML = 翻译值20170.currentIP + '<span style="color: var(--ok);">' + 翻译值20170.smartSelection + '</span>';
+        if (地区值) 地区值.innerHTML = 翻译值20170.regionMatch + '<span style="color: var(--ok);">' + 翻译值20170.sameRegionIP + '</span>';
         return; // 提前返回，不执行后续的地区匹配逻辑
       } else if (数据20167.region && 翻译值20170.regionNames[数据20167.region]) {
         值地区20169 = 数据20167.region;
       }
-      值值20179.innerHTML = 翻译值20170.detectionMethod + '<span style="color: #00ff9d;">' + 翻译值20170.cloudflareDetection + '</span>';
+      值值20179.innerHTML = 翻译值20170.detectionMethod + '<span style="color: var(--ok);">' + 翻译值20170.cloudflareDetection + '</span>';
     } catch (事件值20166) {
-      值值20179.innerHTML = 翻译值20170.detectionMethod + '<span style="color: #ff3860;">' + 翻译值20170.detectionFailed + '</span>';
+      值值20179.innerHTML = 翻译值20170.detectionMethod + '<span style="color: var(--danger);">' + 翻译值20170.detectionFailed + '</span>';
     }
-    地区状态.innerHTML = 翻译值20170.workerRegion + '<span style="color: #00ff9d;">✅ ' + 翻译值20170.regionNames[值地区20169] + '</span>';
+    地区状态.innerHTML = 翻译值20170.workerRegion + '<span style="color: var(--ok);">' + 翻译值20170.regionNames[值地区20169] + '</span>';
 
     // 直接显示配置状态，不再进行检测
     if (备用状态) {
-      备用状态.innerHTML = 翻译值20170.proxyIPStatus + '<span style="color: #00ff9d;">✅ ' + 翻译值20170.proxyIPAvailable + '</span>';
+      备用状态.innerHTML = 翻译值20170.proxyIPStatus + '<span style="color: var(--ok);">' + 翻译值20170.proxyIPAvailable + '</span>';
     }
     if (当前地址) {
-      当前地址.innerHTML = 翻译值20170.currentIP + '<span style="color: #00ff9d;">✅ ' + 翻译值20170.smartSelection + '</span>';
+      当前地址.innerHTML = 翻译值20170.currentIP + '<span style="color: var(--ok);">' + 翻译值20170.smartSelection + '</span>';
     }
     if (地区值) {
-      地区值.innerHTML = 翻译值20170.regionMatch + '<span style="color: #00ff9d;">✅ ' + 翻译值20170.sameRegionIP + '</span>';
+      地区值.innerHTML = 翻译值20170.regionMatch + '<span style="color: var(--ok);">' + 翻译值20170.sameRegionIP + '</span>';
     }
   } catch (错误20165) {
     function 获取凭据20164(名称20163) {
@@ -2899,11 +2909,11 @@ async function 检查系统状态() {
       }
     };
     const 翻译值20156 = 本地值20157[是否值20158 ? 'fa' : 'zh'];
-    document.getElementById('regionStatus').innerHTML = 翻译值20156.workerRegion + '<span style="color: #ff3860;">❌ ' + 翻译值20156.detectionFailed + '</span>';
-    document.getElementById('geoInfo').innerHTML = 翻译值20156.detectionMethod + '<span style="color: #ff3860;">❌ ' + 翻译值20156.detectionFailed + '</span>';
-    document.getElementById('backupStatus').innerHTML = 翻译值20156.proxyIPStatus + '<span style="color: #ff3860;">❌ ' + 翻译值20156.detectionFailed + '</span>';
-    document.getElementById('currentIP').innerHTML = 翻译值20156.currentIP + '<span style="color: #ff3860;">❌ ' + 翻译值20156.detectionFailed + '</span>';
-    document.getElementById('regionMatch').innerHTML = 翻译值20156.regionMatch + '<span style="color: #ff3860;">❌ ' + 翻译值20156.detectionFailed + '</span>';
+    document.getElementById('regionStatus').innerHTML = 翻译值20156.workerRegion + '<span style="color: var(--danger);">' + 翻译值20156.detectionFailed + '</span>';
+    document.getElementById('geoInfo').innerHTML = 翻译值20156.detectionMethod + '<span style="color: var(--danger);">' + 翻译值20156.detectionFailed + '</span>';
+    document.getElementById('backupStatus').innerHTML = 翻译值20156.proxyIPStatus + '<span style="color: var(--danger);">' + 翻译值20156.detectionFailed + '</span>';
+    document.getElementById('currentIP').innerHTML = 翻译值20156.currentIP + '<span style="color: var(--danger);">' + 翻译值20156.detectionFailed + '</span>';
+    document.getElementById('regionMatch').innerHTML = 翻译值20156.regionMatch + '<span style="color: var(--danger);">' + 翻译值20156.detectionFailed + '</span>';
   }
 }
 async function 测试接口() {
@@ -3001,21 +3011,21 @@ async function 检查键值状态() {
     }
     const 本地值20125 = {
       zh: {
-        kvDisabled: '⚠️ KV存储未启用或未配置',
+        kvDisabled: 'KV存储未启用或未配置',
         kvNotConfigured: 'KV存储未配置，无法使用配置管理功能。\\n\\n请在Cloudflare Workers中:\\n1. 创建KV命名空间\\n2. 绑定环境变量 C\\n3. 重新部署代码',
         kvNotEnabled: 'KV存储未配置',
-        kvEnabled: '✅ KV存储已启用，可以使用配置管理功能',
-        kvCheckFailed: '⚠️ KV存储检测失败',
+        kvEnabled: 'KV存储已启用，可以使用配置管理功能',
+        kvCheckFailed: 'KV存储检测失败',
         kvCheckFailedFormat: 'KV存储检测失败: 响应格式错误',
         kvCheckFailedStatus: 'KV存储检测失败 - 状态码: ',
         kvCheckFailedError: 'KV存储检测失败 - 错误: '
       },
       fa: {
-        kvDisabled: '⚠️ ذخیره‌سازی KV فعال نیست یا پیکربندی نشده است',
+        kvDisabled: 'ذخیره‌سازی KV فعال نیست یا پیکربندی نشده است',
         kvNotConfigured: 'ذخیره‌سازی KV پیکربندی نشده است، نمی‌توانید از عملکرد مدیریت تنظیمات استفاده کنید.\\n\\nلطفا در Cloudflare Workers:\\n1. فضای نام KV ایجاد کنید\\n2. متغیر محیطی C را پیوند دهید\\n3. کد را دوباره مستقر کنید',
         kvNotEnabled: 'ذخیره‌سازی KV پیکربندی نشده است',
-        kvEnabled: '✅ ذخیره‌سازی KV فعال است، می‌توانید از مدیریت تنظیمات استفاده کنید',
-        kvCheckFailed: '⚠️ بررسی ذخیره‌سازی KV ناموفق',
+        kvEnabled: 'ذخیره‌سازی KV فعال است، می‌توانید از مدیریت تنظیمات استفاده کنید',
+        kvCheckFailed: 'بررسی ذخیره‌سازی KV ناموفق',
         kvCheckFailedFormat: 'بررسی ذخیره‌سازی KV ناموفق: خطای فرمت پاسخ',
         kvCheckFailedStatus: 'بررسی ذخیره‌سازی KV ناموفق - کد وضعیت: ',
         kvCheckFailedError: 'بررسی ذخیره‌سازی KV ناموفق - خطا: '
@@ -3024,7 +3034,7 @@ async function 检查键值状态() {
     const 翻译值20124 = 本地值20125[是否值20126 ? 'fa' : 'zh'];
     if (响应20133.status === 503) {
       // KV未配置
-      document.getElementById('kvStatus').innerHTML = '<span style="color: #ffb400;">' + 翻译值20124.kvDisabled + '</span>';
+      document.getElementById('kvStatus').innerHTML = '<span style="color: var(--warn);">' + 翻译值20124.kvDisabled + '</span>';
       document.getElementById('configCard').style.display = 'block';
       document.getElementById('currentConfig').textContent = 翻译值20124.kvNotConfigured;
     } else if (响应20133.ok) {
@@ -3033,22 +3043,22 @@ async function 检查键值状态() {
 
         // 检查响应是否包含KV配置信息
         if (数据20123 && 数据20123.kvEnabled === true) {
-          document.getElementById('kvStatus').innerHTML = '<span style="color: #00ff9d;">' + 翻译值20124.kvEnabled + '</span>';
+          document.getElementById('kvStatus').innerHTML = '<span style="color: var(--ok);">' + 翻译值20124.kvEnabled + '</span>';
           document.getElementById('configContent').style.display = 'block';
           document.getElementById('configCard').style.display = 'block';
           await 加载当前配置();
         } else {
-          document.getElementById('kvStatus').innerHTML = '<span style="color: #ffb400;">' + 翻译值20124.kvDisabled + '</span>';
+          document.getElementById('kvStatus').innerHTML = '<span style="color: var(--warn);">' + 翻译值20124.kvDisabled + '</span>';
           document.getElementById('configCard').style.display = 'block';
           document.getElementById('currentConfig').textContent = 翻译值20124.kvNotEnabled;
         }
       } catch (数据对象错误) {
-        document.getElementById('kvStatus').innerHTML = '<span style="color: #ffb400;">' + 翻译值20124.kvCheckFailed + '</span>';
+        document.getElementById('kvStatus').innerHTML = '<span style="color: var(--warn);">' + 翻译值20124.kvCheckFailed + '</span>';
         document.getElementById('configCard').style.display = 'block';
         document.getElementById('currentConfig').textContent = 翻译值20124.kvCheckFailedFormat;
       }
     } else {
-      document.getElementById('kvStatus').innerHTML = '<span style="color: #ffb400;">' + 翻译值20124.kvDisabled + '</span>';
+      document.getElementById('kvStatus').innerHTML = '<span style="color: var(--warn);">' + 翻译值20124.kvDisabled + '</span>';
       document.getElementById('configCard').style.display = 'block';
       document.getElementById('currentConfig').textContent = 翻译值20124.kvCheckFailedStatus + 响应20133.status;
     }
@@ -3069,16 +3079,16 @@ async function 检查键值状态() {
     }
     const 本地值20119 = {
       zh: {
-        kvDisabled: '⚠️ KV存储未启用或未配置',
+        kvDisabled: 'KV存储未启用或未配置',
         kvCheckFailedError: 'KV存储检测失败 - 错误: '
       },
       fa: {
-        kvDisabled: '⚠️ ذخیره‌سازی KV فعال نیست یا پیکربندی نشده است',
+        kvDisabled: 'ذخیره‌سازی KV فعال نیست یا پیکربندی نشده است',
         kvCheckFailedError: 'بررسی ذخیره‌سازی KV ناموفق - خطا: '
       }
     };
     const 翻译值20118 = 本地值20119[是否值 ? 'fa' : 'zh'];
-    document.getElementById('kvStatus').innerHTML = '<span style="color: #ffb400;">' + 翻译值20118.kvDisabled + '</span>';
+    document.getElementById('kvStatus').innerHTML = '<span style="color: var(--warn);">' + 翻译值20118.kvDisabled + '</span>';
     document.getElementById('configCard').style.display = 'block';
     document.getElementById('currentConfig').textContent = 翻译值20118.kvCheckFailedError + 错误20122.message;
   }
@@ -3268,7 +3278,7 @@ function 更新路径类型状态(customPath) {
   const link = document.createElement('a');
   link.href = window.CFNEW.subUrl;
   link.textContent = window.CFNEW.subUrl;
-  link.style.cssText = 'color:#00f0ff;overflow-wrap:anywhere';
+  link.style.cssText = 'color:var(--accent);overflow-wrap:anywhere';
   label.append(link);
   element.append(configPath, label);
 }
@@ -3284,16 +3294,16 @@ function 更新工作器地区状态() {
     if (是否有自定义地址) {
       值地区.style.opacity = '0.5';
       值地区.style.cursor = 'not-allowed';
-      值地区.style.backgroundColor = 'rgba(0, 0, 0, 0.5)';
+      值地区.style.backgroundColor = 'var(--surface-2)';
       // 显示提示信息
       if (值地区值) {
         值地区值.style.display = 'block';
-        值地区值.style.color = '#ffb400';
+        值地区值.style.color = 'var(--warn)';
       }
     } else {
       值地区.style.opacity = '1';
       值地区.style.cursor = 'pointer';
-      值地区.style.backgroundColor = 'rgba(0, 0, 0, 0.8)';
+      值地区.style.backgroundColor = 'var(--field)';
       // 隐藏提示信息
       if (值地区值) {
         值地区值.style.display = 'none';
@@ -3327,8 +3337,8 @@ function 显示状态(消息20100, 类型20099) {
   if (状态值) {
     状态值.textContent = 消息20100;
     状态值.style.display = 'block';
-    状态值.style.color = 类型20099 === 'success' ? '#00f0ff' : '#ff3860';
-    状态值.style.borderColor = 类型20099 === 'success' ? '#00f0ff' : '#ff3860';
+    状态值.style.color = 类型20099 === 'success' ? 'var(--accent)' : 'var(--danger)';
+    状态值.style.borderColor = 类型20099 === 'success' ? 'var(--accent)' : 'var(--danger)';
     setTimeout(function () {
       状态值.style.display = 'none';
     }, 3000);
@@ -3418,7 +3428,7 @@ async function 检查加密问候状态() {
   try {
     const 当前网址 = window.location.href;
     const 订阅网址 = window.CFNEW.subUrl;
-    加密客户端问候状态值.innerHTML = 'ECH状态: <span style="color: #ffb400;">检测中...</span>';
+    加密客户端问候状态值.innerHTML = 'ECH状态: <span style="color: var(--warn);">检测中...</span>';
     const 响应20095 = await fetch(订阅网址, {
       method: 'GET',
       headers: {
@@ -3428,12 +3438,12 @@ async function 检查加密问候状态() {
     const 加密客户端问候状态头部 = 响应20095.headers.get('X-ECH-Status');
     const 加密客户端问候配置长度 = 响应20095.headers.get('X-ECH-Config-Length');
     if (加密客户端问候状态头部 === 'ENABLED') {
-      加密客户端问候状态值.innerHTML = 'ECH状态: <span style="color: #00ff9d;">✅ 已启用' + (加密客户端问候配置长度 ? ' (配置长度: ' + 加密客户端问候配置长度 + ')' : '') + '</span>';
+      加密客户端问候状态值.innerHTML = 'ECH状态: <span style="color: var(--ok);">已启用' + (加密客户端问候配置长度 ? ' (配置长度: ' + 加密客户端问候配置长度 + ')' : '') + '</span>';
     } else {
-      加密客户端问候状态值.innerHTML = 'ECH状态: <span style="color: #ffb400;">⚠️ 未启用</span>';
+      加密客户端问候状态值.innerHTML = 'ECH状态: <span style="color: var(--warn);">未启用</span>';
     }
   } catch (错误20094) {
-    加密客户端问候状态值.innerHTML = 'ECH状态: <span style="color: #ff3860;">❌ 检测失败: ' + 错误20094.message + '</span>';
+    加密客户端问候状态值.innerHTML = 'ECH状态: <span style="color: var(--danger);">检测失败: ' + 错误20094.message + '</span>';
   }
 }
 document.addEventListener('DOMContentLoaded', function () {
@@ -3756,7 +3766,7 @@ document.addEventListener('DOMContentLoaded', function () {
         显示状态('${是否值236 ? 'خطا در دریافت' : '获取失败'}: ' + 错误20060.message, 'error');
       } finally {
         获取地址值.disabled = false;
-        获取地址值.textContent = '⬇ ${是否值236 ? 'دریافت IP' : '获取IP'}';
+        获取地址值.textContent = '${是否值236 ? 'دریافت IP' : '获取IP'}';
       }
     });
   }
@@ -3819,7 +3829,7 @@ document.addEventListener('DOMContentLoaded', function () {
           return null;
         }
         const 结果项目 = document.createElement('div');
-        结果项目.style.cssText = 'display: flex; align-items: center; padding: 8px; border-bottom: 1px solid #003300; gap: 10px;';
+        结果项目.style.cssText = 'display: flex; align-items: center; padding: 8px; border-bottom: 1px solid var(--line); gap: 10px;';
         结果项目.dataset.index = 索引20045;
         结果项目.dataset.colo = 结果20046.colo || '';
         if (!值值20044) {
@@ -3834,8 +3844,8 @@ document.addEventListener('DOMContentLoaded', function () {
         const 本地值20042 = document.createElement('div');
         本地值20042.style.cssText = 'flex: 1; font-family: monospace; font-size: 13px;';
         const 机房名称20041 = 结果20046.colo ? 获取机房名称(结果20046.colo) : '';
-        const 机房显示 = 机房名称20041 ? ' <span style="color: #00aaff;">[' + 机房名称20041 + ']</span>' : '';
-        本地值20042.innerHTML = '<span style="color: #00f0ff;">' + 结果20046.host + ':' + 结果20046.port + '</span>' + 机房显示 + ' <span style="color: #ffff00;">' + 结果20046.latency + 'ms</span>';
+        const 机房显示 = 机房名称20041 ? ' <span style="color: var(--muted);">[' + 机房名称20041 + ']</span>' : '';
+        本地值20042.innerHTML = '<span style="color: var(--accent);">' + 结果20046.host + ':' + 结果20046.port + '</span>' + 机房显示 + ' <span style="color: var(--text-2);">' + 结果20046.latency + 'ms</span>';
         结果项目.appendChild(复选框20043);
         结果项目.appendChild(本地值20042);
         结果列表列表.appendChild(结果项目);
@@ -3994,278 +4004,278 @@ document.addEventListener('DOMContentLoaded', function () {
     return 十六进制;
   }
   const 机房映射 = {
-    'SJC': '🇺🇸 圣何塞',
-    'LAX': '🇺🇸 洛杉矶',
-    'SEA': '🇺🇸 西雅图',
-    'SFO': '🇺🇸 旧金山',
-    'DFW': '🇺🇸 达拉斯',
-    'ORD': '🇺🇸 芝加哥',
-    'IAD': '🇺🇸 华盛顿',
-    'ATL': '🇺🇸 亚特兰大',
-    'MIA': '🇺🇸 迈阿密',
-    'DEN': '🇺🇸 丹佛',
-    'PHX': '🇺🇸 凤凰城',
-    'BOS': '🇺🇸 波士顿',
-    'EWR': '🇺🇸 纽瓦克',
-    'JFK': '🇺🇸 纽约',
-    'LAS': '🇺🇸 拉斯维加斯',
-    'MSP': '🇺🇸 明尼阿波利斯',
-    'DTW': '🇺🇸 底特律',
-    'PHL': '🇺🇸 费城',
-    'CLT': '🇺🇸 夏洛特',
-    'SLC': '🇺🇸 盐湖城',
-    'PDX': '🇺🇸 波特兰',
-    'SAN': '🇺🇸 圣地亚哥',
-    'TPA': '🇺🇸 坦帕',
-    'IAH': '🇺🇸 休斯顿',
-    'MCO': '🇺🇸 奥兰多',
-    'AUS': '🇺🇸 奥斯汀',
-    'BNA': '🇺🇸 纳什维尔',
-    'RDU': '🇺🇸 罗利',
-    'IND': '🇺🇸 印第安纳波利斯',
-    'CMH': '🇺🇸 哥伦布',
-    'MCI': '🇺🇸 堪萨斯城',
-    'OMA': '🇺🇸 奥马哈',
-    'ABQ': '🇺🇸 阿尔伯克基',
-    'OKC': '🇺🇸 俄克拉荷马城',
-    'MEM': '🇺🇸 孟菲斯',
-    'JAX': '🇺🇸 杰克逊维尔',
-    'RIC': '🇺🇸 里士满',
-    'BUF': '🇺🇸 布法罗',
-    'PIT': '🇺🇸 匹兹堡',
-    'CLE': '🇺🇸 克利夫兰',
-    'CVG': '🇺🇸 辛辛那提',
-    'MKE': '🇺🇸 密尔沃基',
-    'STL': '🇺🇸 圣路易斯',
-    'SAT': '🇺🇸 圣安东尼奥',
-    'HNL': '🇺🇸 檀香山',
-    'ANC': '🇺🇸 安克雷奇',
-    'SMF': '🇺🇸 萨克拉门托',
-    'ONT': '🇺🇸 安大略',
-    'OAK': '🇺🇸 奥克兰',
-    'HKG': '🇭🇰 香港',
-    'TPE': '🇹🇼 台北',
-    'TSA': '🇹🇼 台北松山',
-    'KHH': '🇹🇼 高雄',
-    'NRT': '🇯🇵 东京成田',
-    'HND': '🇯🇵 东京羽田',
-    'KIX': '🇯🇵 大阪关西',
-    'ITM': '🇯🇵 大阪伊丹',
-    'NGO': '🇯🇵 名古屋',
-    'FUK': '🇯🇵 福冈',
-    'CTS': '🇯🇵 札幌',
-    'OKA': '🇯🇵 冲绳',
-    'ICN': '🇰🇷 首尔仁川',
-    'GMP': '🇰🇷 首尔金浦',
-    'PUS': '🇰🇷 釜山',
-    'SIN': '🇸🇬 新加坡',
-    'BKK': '🇹🇭 曼谷',
-    'DMK': '🇹🇭 曼谷廊曼',
-    'KUL': '🇲🇾 吉隆坡',
-    'CGK': '🇮🇩 雅加达',
-    'MNL': '🇵🇭 马尼拉',
-    'CEB': '🇵🇭 宿务',
-    'HAN': '🇻🇳 河内',
-    'SGN': '🇻🇳 胡志明',
-    'DAD': '🇻🇳 岘港',
-    'RGN': '🇲🇲 仰光',
-    'PNH': '🇰🇭 金边',
-    'REP': '🇰🇭 暹粒',
-    'VTE': '🇱🇦 万象',
-    'BOM': '🇮🇳 孟买',
-    'DEL': '🇮🇳 新德里',
-    'MAA': '🇮🇳 金奈',
-    'BLR': '🇮🇳 班加罗尔',
-    'CCU': '🇮🇳 加尔各答',
-    'HYD': '🇮🇳 海得拉巴',
-    'AMD': '🇮🇳 艾哈迈达巴德',
-    'COK': '🇮🇳 科钦',
-    'PNQ': '🇮🇳 浦那',
-    'GOI': '🇮🇳 果阿',
-    'CMB': '🇱🇰 科伦坡',
-    'DAC': '🇧🇩 达卡',
-    'KTM': '🇳🇵 加德满都',
-    'ISB': '🇵🇰 伊斯兰堡',
-    'KHI': '🇵🇰 卡拉奇',
-    'LHE': '🇵🇰 拉合尔',
-    'LHR': '🇬🇧 伦敦希思罗',
-    'LGW': '🇬🇧 伦敦盖特威克',
-    'STN': '🇬🇧 伦敦斯坦斯特德',
-    'LTN': '🇬🇧 伦敦卢顿',
-    'MAN': '🇬🇧 曼彻斯特',
-    'EDI': '🇬🇧 爱丁堡',
-    'BHX': '🇬🇧 伯明翰',
-    'CDG': '🇫🇷 巴黎戴高乐',
-    'ORY': '🇫🇷 巴黎奥利',
-    'MRS': '🇫🇷 马赛',
-    'LYS': '🇫🇷 里昂',
-    'NCE': '🇫🇷 尼斯',
-    'FRA': '🇩🇪 法兰克福',
-    'MUC': '🇩🇪 慕尼黑',
-    'TXL': '🇩🇪 柏林',
-    'BER': '🇩🇪 柏林勃兰登堡',
-    'HAM': '🇩🇪 汉堡',
-    'DUS': '🇩🇪 杜塞尔多夫',
-    'CGN': '🇩🇪 科隆',
-    'STR': '🇩🇪 斯图加特',
-    'AMS': '🇳🇱 阿姆斯特丹',
-    'BRU': '🇧🇪 布鲁塞尔',
-    'LUX': '🇱🇺 卢森堡',
-    'ZRH': '🇨🇭 苏黎世',
-    'GVA': '🇨🇭 日内瓦',
-    'BSL': '🇨🇭 巴塞尔',
-    'VIE': '🇦🇹 维也纳',
-    'PRG': '🇨🇿 布拉格',
-    'BUD': '🇭🇺 布达佩斯',
-    'WAW': '🇵🇱 华沙',
-    'KRK': '🇵🇱 克拉科夫',
-    'MXP': '🇮🇹 米兰马尔彭萨',
-    'LIN': '🇮🇹 米兰利纳特',
-    'FCO': '🇮🇹 罗马',
-    'VCE': '🇮🇹 威尼斯',
-    'NAP': '🇮🇹 那不勒斯',
-    'FLR': '🇮🇹 佛罗伦萨',
-    'BGY': '🇮🇹 贝加莫',
-    'MAD': '🇪🇸 马德里',
-    'BCN': '🇪🇸 巴塞罗那',
-    'PMI': '🇪🇸 帕尔马',
-    'AGP': '🇪🇸 马拉加',
-    'VLC': '🇪🇸 瓦伦西亚',
-    'SVQ': '🇪🇸 塞维利亚',
-    'BIO': '🇪🇸 毕尔巴鄂',
-    'LIS': '🇵🇹 里斯本',
-    'OPO': '🇵🇹 波尔图',
-    'FAO': '🇵🇹 法鲁',
-    'DUB': '🇮🇪 都柏林',
-    'CPH': '🇩🇰 哥本哈根',
-    'ARN': '🇸🇪 斯德哥尔摩',
-    'GOT': '🇸🇪 哥德堡',
-    'OSL': '🇳🇴 奥斯陆',
-    'BGO': '🇳🇴 卑尔根',
-    'HEL': '🇫🇮 赫尔辛基',
-    'RIX': '🇱🇻 里加',
-    'TLL': '🇪🇪 塔林',
-    'VNO': '🇱🇹 维尔纽斯',
-    'ATH': '🇬🇷 雅典',
-    'SKG': '🇬🇷 塞萨洛尼基',
-    'SOF': '🇧🇬 索非亚',
-    'OTP': '🇷🇴 布加勒斯特',
-    'BEG': '🇷🇸 贝尔格莱德',
-    'ZAG': '🇭🇷 萨格勒布',
-    'LJU': '🇸🇮 卢布尔雅那',
-    'KBP': '🇺🇦 基辅',
-    'IEV': '🇺🇦 基辅茹良尼',
-    'ODS': '🇺🇦 敖德萨',
-    'SVO': '🇷🇺 莫斯科谢列梅捷沃',
-    'DME': '🇷🇺 莫斯科多莫杰多沃',
-    'VKO': '🇷🇺 莫斯科伏努科沃',
-    'LED': '🇷🇺 圣彼得堡',
-    'IST': '🇹🇷 伊斯坦布尔',
-    'SAW': '🇹🇷 伊斯坦布尔萨比哈',
-    'ESB': '🇹🇷 安卡拉',
-    'AYT': '🇹🇷 安塔利亚',
-    'ADB': '🇹🇷 伊兹密尔',
-    'TLV': '🇮🇱 特拉维夫',
-    'AMM': '🇯🇴 安曼',
-    'BEY': '🇱🇧 贝鲁特',
-    'BAH': '🇧🇭 巴林',
-    'KWI': '🇰🇼 科威特',
-    'DXB': '🇦🇪 迪拜',
-    'AUH': '🇦🇪 阿布扎比',
-    'SHJ': '🇦🇪 沙迦',
-    'DOH': '🇶🇦 多哈',
-    'MCT': '🇴🇲 马斯喀特',
-    'RUH': '🇸🇦 利雅得',
-    'JED': '🇸🇦 吉达',
-    'DMM': '🇸🇦 达曼',
-    'CAI': '🇪🇬 开罗',
-    'HBE': '🇪🇬 亚历山大',
-    'SSH': '🇪🇬 沙姆沙伊赫',
-    'CMN': '🇲🇦 卡萨布兰卡',
-    'RAK': '🇲🇦 马拉喀什',
-    'TUN': '🇹🇳 突尼斯',
-    'ALG': '🇩🇿 阿尔及尔',
-    'LOS': '🇳🇬 拉各斯',
-    'ABV': '🇳🇬 阿布贾',
-    'ACC': '🇬🇭 阿克拉',
-    'NBO': '🇰🇪 内罗毕',
-    'MBA': '🇰🇪 蒙巴萨',
-    'ADD': '🇪🇹 亚的斯亚贝巴',
-    'DAR': '🇹🇿 达累斯萨拉姆',
-    'JNB': '🇿🇦 约翰内斯堡',
-    'CPT': '🇿🇦 开普敦',
-    'DUR': '🇿🇦 德班',
-    'HRE': '🇿🇼 哈拉雷',
-    'LUN': '🇿🇲 卢萨卡',
-    'MRU': '🇲🇺 毛里求斯',
-    'SEZ': '🇸🇨 塞舌尔',
-    'SYD': '🇦🇺 悉尼',
-    'MEL': '🇦🇺 墨尔本',
-    'BNE': '🇦🇺 布里斯班',
-    'PER': '🇦🇺 珀斯',
-    'ADL': '🇦🇺 阿德莱德',
-    'CBR': '🇦🇺 堪培拉',
-    'OOL': '🇦🇺 黄金海岸',
-    'CNS': '🇦🇺 凯恩斯',
-    'AKL': '🇳🇿 奥克兰',
-    'WLG': '🇳🇿 惠灵顿',
-    'CHC': '🇳🇿 基督城',
-    'ZQN': '🇳🇿 皇后镇',
-    'NAN': '🇫🇯 楠迪',
-    'PPT': '🇵🇫 帕皮提',
-    'GUM': '🇬🇺 关岛',
-    'GRU': '🇧🇷 圣保罗瓜鲁柳斯',
-    'CGH': '🇧🇷 圣保罗孔戈尼亚斯',
-    'GIG': '🇧🇷 里约热内卢',
-    'BSB': '🇧🇷 巴西利亚',
-    'CNF': '🇧🇷 贝洛奥里藏特',
-    'POA': '🇧🇷 阿雷格里港',
-    'CWB': '🇧🇷 库里蒂巴',
-    'FOR': '🇧🇷 福塔莱萨',
-    'REC': '🇧🇷 累西腓',
-    'SSA': '🇧🇷 萨尔瓦多',
-    'EZE': '🇦🇷 布宜诺斯艾利斯',
-    'AEP': '🇦🇷 布宜诺斯艾利斯城',
-    'COR': '🇦🇷 科尔多瓦',
-    'MDZ': '🇦🇷 门多萨',
-    'SCL': '🇨🇱 圣地亚哥',
-    'LIM': '🇵🇪 利马',
-    'BOG': '🇨🇴 波哥大',
-    'MDE': '🇨🇴 麦德林',
-    'CLO': '🇨🇴 卡利',
-    'UIO': '🇪🇨 基多',
-    'GYE': '🇪🇨 瓜亚基尔',
-    'CCS': '🇻🇪 加拉加斯',
-    'MVD': '🇺🇾 蒙得维的亚',
-    'ASU': '🇵🇾 亚松森',
-    'PTY': '🇵🇦 巴拿马城',
-    'SJO': '🇨🇷 圣何塞',
-    'GUA': '🇬🇹 危地马拉城',
-    'SAL': '🇸🇻 圣萨尔瓦多',
-    'TGU': '🇭🇳 特古西加尔巴',
-    'MGA': '🇳🇮 马那瓜',
-    'BZE': '🇧🇿 伯利兹城',
-    'MEX': '🇲🇽 墨西哥城',
-    'GDL': '🇲🇽 瓜达拉哈拉',
-    'MTY': '🇲🇽 蒙特雷',
-    'CUN': '🇲🇽 坎昆',
-    'TIJ': '🇲🇽 蒂华纳',
-    'SJD': '🇲🇽 圣何塞德尔卡沃',
-    'YYZ': '🇨🇦 多伦多',
-    'YVR': '🇨🇦 温哥华',
-    'YUL': '🇨🇦 蒙特利尔',
-    'YYC': '🇨🇦 卡尔加里',
-    'YEG': '🇨🇦 埃德蒙顿',
-    'YOW': '🇨🇦 渥太华',
-    'YWG': '🇨🇦 温尼伯',
-    'YHZ': '🇨🇦 哈利法克斯',
-    'HAV': '🇨🇺 哈瓦那',
-    'SJU': '🇵🇷 圣胡安',
-    'SDQ': '🇩🇴 圣多明各',
-    'PAP': '🇭🇹 太子港',
-    'KIN': '🇯🇲 金斯顿',
-    'NAS': '🇧🇸 拿骚',
-    'MBJ': '🇯🇲 蒙特哥贝'
+    'SJC': '🇸 圣何塞',
+    'LAX': '🇸 洛杉矶',
+    'SEA': '🇸 西雅图',
+    'SFO': '🇸 旧金山',
+    'DFW': '🇸 达拉斯',
+    'ORD': '🇸 芝加哥',
+    'IAD': '🇸 华盛顿',
+    'ATL': '🇸 亚特兰大',
+    'MIA': '🇸 迈阿密',
+    'DEN': '🇸 丹佛',
+    'PHX': '🇸 凤凰城',
+    'BOS': '🇸 波士顿',
+    'EWR': '🇸 纽瓦克',
+    'JFK': '🇸 纽约',
+    'LAS': '🇸 拉斯维加斯',
+    'MSP': '🇸 明尼阿波利斯',
+    'DTW': '🇸 底特律',
+    'PHL': '🇸 费城',
+    'CLT': '🇸 夏洛特',
+    'SLC': '🇸 盐湖城',
+    'PDX': '🇸 波特兰',
+    'SAN': '🇸 圣地亚哥',
+    'TPA': '🇸 坦帕',
+    'IAH': '🇸 休斯顿',
+    'MCO': '🇸 奥兰多',
+    'AUS': '🇸 奥斯汀',
+    'BNA': '🇸 纳什维尔',
+    'RDU': '🇸 罗利',
+    'IND': '🇸 印第安纳波利斯',
+    'CMH': '🇸 哥伦布',
+    'MCI': '🇸 堪萨斯城',
+    'OMA': '🇸 奥马哈',
+    'ABQ': '🇸 阿尔伯克基',
+    'OKC': '🇸 俄克拉荷马城',
+    'MEM': '🇸 孟菲斯',
+    'JAX': '🇸 杰克逊维尔',
+    'RIC': '🇸 里士满',
+    'BUF': '🇸 布法罗',
+    'PIT': '🇸 匹兹堡',
+    'CLE': '🇸 克利夫兰',
+    'CVG': '🇸 辛辛那提',
+    'MKE': '🇸 密尔沃基',
+    'STL': '🇸 圣路易斯',
+    'SAT': '🇸 圣安东尼奥',
+    'HNL': '🇸 檀香山',
+    'ANC': '🇸 安克雷奇',
+    'SMF': '🇸 萨克拉门托',
+    'ONT': '🇸 安大略',
+    'OAK': '🇸 奥克兰',
+    'HKG': '🇰 香港',
+    'TPE': '🇼 台北',
+    'TSA': '🇼 台北松山',
+    'KHH': '🇼 高雄',
+    'NRT': '🇵 东京成田',
+    'HND': '🇵 东京羽田',
+    'KIX': '🇵 大阪关西',
+    'ITM': '🇵 大阪伊丹',
+    'NGO': '🇵 名古屋',
+    'FUK': '🇵 福冈',
+    'CTS': '🇵 札幌',
+    'OKA': '🇵 冲绳',
+    'ICN': '🇷 首尔仁川',
+    'GMP': '🇷 首尔金浦',
+    'PUS': '🇷 釜山',
+    'SIN': '🇬 新加坡',
+    'BKK': '🇭 曼谷',
+    'DMK': '🇭 曼谷廊曼',
+    'KUL': '🇾 吉隆坡',
+    'CGK': '🇩 雅加达',
+    'MNL': '🇭 马尼拉',
+    'CEB': '🇭 宿务',
+    'HAN': '🇳 河内',
+    'SGN': '🇳 胡志明',
+    'DAD': '🇳 岘港',
+    'RGN': '🇲 仰光',
+    'PNH': '🇭 金边',
+    'REP': '🇭 暹粒',
+    'VTE': '🇦 万象',
+    'BOM': '🇳 孟买',
+    'DEL': '🇳 新德里',
+    'MAA': '🇳 金奈',
+    'BLR': '🇳 班加罗尔',
+    'CCU': '🇳 加尔各答',
+    'HYD': '🇳 海得拉巴',
+    'AMD': '🇳 艾哈迈达巴德',
+    'COK': '🇳 科钦',
+    'PNQ': '🇳 浦那',
+    'GOI': '🇳 果阿',
+    'CMB': '🇰 科伦坡',
+    'DAC': '🇩 达卡',
+    'KTM': '🇵 加德满都',
+    'ISB': '🇰 伊斯兰堡',
+    'KHI': '🇰 卡拉奇',
+    'LHE': '🇰 拉合尔',
+    'LHR': '🇧 伦敦希思罗',
+    'LGW': '🇧 伦敦盖特威克',
+    'STN': '🇧 伦敦斯坦斯特德',
+    'LTN': '🇧 伦敦卢顿',
+    'MAN': '🇧 曼彻斯特',
+    'EDI': '🇧 爱丁堡',
+    'BHX': '🇧 伯明翰',
+    'CDG': '🇷 巴黎戴高乐',
+    'ORY': '🇷 巴黎奥利',
+    'MRS': '🇷 马赛',
+    'LYS': '🇷 里昂',
+    'NCE': '🇷 尼斯',
+    'FRA': '🇪 法兰克福',
+    'MUC': '🇪 慕尼黑',
+    'TXL': '🇪 柏林',
+    'BER': '🇪 柏林勃兰登堡',
+    'HAM': '🇪 汉堡',
+    'DUS': '🇪 杜塞尔多夫',
+    'CGN': '🇪 科隆',
+    'STR': '🇪 斯图加特',
+    'AMS': '🇱 阿姆斯特丹',
+    'BRU': '🇪 布鲁塞尔',
+    'LUX': '🇺 卢森堡',
+    'ZRH': '🇭 苏黎世',
+    'GVA': '🇭 日内瓦',
+    'BSL': '🇭 巴塞尔',
+    'VIE': '🇹 维也纳',
+    'PRG': '🇿 布拉格',
+    'BUD': '🇺 布达佩斯',
+    'WAW': '🇱 华沙',
+    'KRK': '🇱 克拉科夫',
+    'MXP': '🇹 米兰马尔彭萨',
+    'LIN': '🇹 米兰利纳特',
+    'FCO': '🇹 罗马',
+    'VCE': '🇹 威尼斯',
+    'NAP': '🇹 那不勒斯',
+    'FLR': '🇹 佛罗伦萨',
+    'BGY': '🇹 贝加莫',
+    'MAD': '🇸 马德里',
+    'BCN': '🇸 巴塞罗那',
+    'PMI': '🇸 帕尔马',
+    'AGP': '🇸 马拉加',
+    'VLC': '🇸 瓦伦西亚',
+    'SVQ': '🇸 塞维利亚',
+    'BIO': '🇸 毕尔巴鄂',
+    'LIS': '🇹 里斯本',
+    'OPO': '🇹 波尔图',
+    'FAO': '🇹 法鲁',
+    'DUB': '🇪 都柏林',
+    'CPH': '🇰 哥本哈根',
+    'ARN': '🇪 斯德哥尔摩',
+    'GOT': '🇪 哥德堡',
+    'OSL': '🇴 奥斯陆',
+    'BGO': '🇴 卑尔根',
+    'HEL': '🇮 赫尔辛基',
+    'RIX': '🇻 里加',
+    'TLL': '🇪 塔林',
+    'VNO': '🇹 维尔纽斯',
+    'ATH': '🇷 雅典',
+    'SKG': '🇷 塞萨洛尼基',
+    'SOF': '🇬 索非亚',
+    'OTP': '🇴 布加勒斯特',
+    'BEG': '🇸 贝尔格莱德',
+    'ZAG': '🇷 萨格勒布',
+    'LJU': '🇮 卢布尔雅那',
+    'KBP': '🇦 基辅',
+    'IEV': '🇦 基辅茹良尼',
+    'ODS': '🇦 敖德萨',
+    'SVO': '🇺 莫斯科谢列梅捷沃',
+    'DME': '🇺 莫斯科多莫杰多沃',
+    'VKO': '🇺 莫斯科伏努科沃',
+    'LED': '🇺 圣彼得堡',
+    'IST': '🇷 伊斯坦布尔',
+    'SAW': '🇷 伊斯坦布尔萨比哈',
+    'ESB': '🇷 安卡拉',
+    'AYT': '🇷 安塔利亚',
+    'ADB': '🇷 伊兹密尔',
+    'TLV': '🇱 特拉维夫',
+    'AMM': '🇴 安曼',
+    'BEY': '🇧 贝鲁特',
+    'BAH': '🇭 巴林',
+    'KWI': '🇼 科威特',
+    'DXB': '🇪 迪拜',
+    'AUH': '🇪 阿布扎比',
+    'SHJ': '🇪 沙迦',
+    'DOH': '🇦 多哈',
+    'MCT': '🇲 马斯喀特',
+    'RUH': '🇦 利雅得',
+    'JED': '🇦 吉达',
+    'DMM': '🇦 达曼',
+    'CAI': '🇬 开罗',
+    'HBE': '🇬 亚历山大',
+    'SSH': '🇬 沙姆沙伊赫',
+    'CMN': '🇦 卡萨布兰卡',
+    'RAK': '🇦 马拉喀什',
+    'TUN': '🇳 突尼斯',
+    'ALG': '🇿 阿尔及尔',
+    'LOS': '🇬 拉各斯',
+    'ABV': '🇬 阿布贾',
+    'ACC': '🇭 阿克拉',
+    'NBO': '🇪 内罗毕',
+    'MBA': '🇪 蒙巴萨',
+    'ADD': '🇹 亚的斯亚贝巴',
+    'DAR': '🇿 达累斯萨拉姆',
+    'JNB': '🇦 约翰内斯堡',
+    'CPT': '🇦 开普敦',
+    'DUR': '🇦 德班',
+    'HRE': '🇼 哈拉雷',
+    'LUN': '🇲 卢萨卡',
+    'MRU': '🇺 毛里求斯',
+    'SEZ': '🇨 塞舌尔',
+    'SYD': '🇺 悉尼',
+    'MEL': '🇺 墨尔本',
+    'BNE': '🇺 布里斯班',
+    'PER': '🇺 珀斯',
+    'ADL': '🇺 阿德莱德',
+    'CBR': '🇺 堪培拉',
+    'OOL': '🇺 黄金海岸',
+    'CNS': '🇺 凯恩斯',
+    'AKL': '🇿 奥克兰',
+    'WLG': '🇿 惠灵顿',
+    'CHC': '🇿 基督城',
+    'ZQN': '🇿 皇后镇',
+    'NAN': '🇯 楠迪',
+    'PPT': '🇫 帕皮提',
+    'GUM': '🇺 关岛',
+    'GRU': '🇷 圣保罗瓜鲁柳斯',
+    'CGH': '🇷 圣保罗孔戈尼亚斯',
+    'GIG': '🇷 里约热内卢',
+    'BSB': '🇷 巴西利亚',
+    'CNF': '🇷 贝洛奥里藏特',
+    'POA': '🇷 阿雷格里港',
+    'CWB': '🇷 库里蒂巴',
+    'FOR': '🇷 福塔莱萨',
+    'REC': '🇷 累西腓',
+    'SSA': '🇷 萨尔瓦多',
+    'EZE': '🇷 布宜诺斯艾利斯',
+    'AEP': '🇷 布宜诺斯艾利斯城',
+    'COR': '🇷 科尔多瓦',
+    'MDZ': '🇷 门多萨',
+    'SCL': '🇱 圣地亚哥',
+    'LIM': '🇪 利马',
+    'BOG': '🇴 波哥大',
+    'MDE': '🇴 麦德林',
+    'CLO': '🇴 卡利',
+    'UIO': '🇨 基多',
+    'GYE': '🇨 瓜亚基尔',
+    'CCS': '🇪 加拉加斯',
+    'MVD': '🇾 蒙得维的亚',
+    'ASU': '🇾 亚松森',
+    'PTY': '🇦 巴拿马城',
+    'SJO': '🇷 圣何塞',
+    'GUA': '🇹 危地马拉城',
+    'SAL': '🇻 圣萨尔瓦多',
+    'TGU': '🇳 特古西加尔巴',
+    'MGA': '🇮 马那瓜',
+    'BZE': '🇿 伯利兹城',
+    'MEX': '🇽 墨西哥城',
+    'GDL': '🇽 瓜达拉哈拉',
+    'MTY': '🇽 蒙特雷',
+    'CUN': '🇽 坎昆',
+    'TIJ': '🇽 蒂华纳',
+    'SJD': '🇽 圣何塞德尔卡沃',
+    'YYZ': '🇦 多伦多',
+    'YVR': '🇦 温哥华',
+    'YUL': '🇦 蒙特利尔',
+    'YYC': '🇦 卡尔加里',
+    'YEG': '🇦 埃德蒙顿',
+    'YOW': '🇦 渥太华',
+    'YWG': '🇦 温尼伯',
+    'YHZ': '🇦 哈利法克斯',
+    'HAV': '🇺 哈瓦那',
+    'SJU': '🇷 圣胡安',
+    'SDQ': '🇴 圣多明各',
+    'PAP': '🇹 太子港',
+    'KIN': '🇲 金斯顿',
+    'NAS': '🇸 拿骚',
+    'MBJ': '🇲 蒙特哥贝'
   };
   function 获取机房名称(机房20018) {
     return 机房映射[机房20018] || 机房20018;
@@ -4303,7 +4313,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const 城市列表 = Array.from(城市映射.values()).sort((甲值20014, 乙值20013) => 甲值20014.name.localeCompare(乙值20013.name));
     城市列表.forEach(城市 => {
       const 标签 = document.createElement('label');
-      标签.style.cssText = 'display: inline-flex; align-items: center; cursor: pointer; color: #00f0ff; font-size: 0.85rem; padding: 4px 8px; background: rgba(20, 5, 50, 0.4); border: 1px solid #7aa9c4; border-radius: 4px;';
+      标签.style.cssText = 'display: inline-flex; align-items: center; cursor: pointer; color: var(--accent); font-size: 0.85rem; padding: 4px 8px; background: var(--surface-2); border: 1px solid var(--line-strong); border-radius: 4px;';
       const 复选框20012 = document.createElement('input');
       复选框20012.type = 'checkbox';
       复选框20012.value = 城市.colo;

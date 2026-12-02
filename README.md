@@ -1,3 +1,5 @@
+<img src="./docs/logo.svg" width="56" height="56" alt="CFnew">
+
 # CFnew 独立面板
 
 [![部署到 Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FbyJoey%2Fcfnew-panel&project-name=cfnew-panel&repository-name=cfnew-panel)
@@ -7,6 +9,11 @@
 把 CFnew 控制台、优选操作和订阅生成放在 Vercel，Cloudflare Worker 只负责代理转发和 KV 配置。节点流量直接连接你自己的 Worker，不经过面板。
 
 图文教程：[CFnew 独立面板：Vercel 一键部署](https://joeyblog.net/cfnew-panel-vercel-deploy.html)。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/console-dark.jpg">
+  <img alt="CFnew 独立面板控制台" src="./docs/console-light.jpg">
+</picture>
 
 ## 一键部署
 
@@ -96,6 +103,13 @@ docker compose up -d --build
 
 面板不把 UUID 或配置写入数据库。勾选“记住节点”只保存在当前浏览器；UUID 和订阅地址相当于访问凭据，勿公开分享，反代访问日志建议不记录这些入口。
 
+## 界面
+
+- 外观有跟随系统、浅色、深色三档，在右上角切换，选择记在当前浏览器。
+- 顶栏目录直达订阅链接、运行状态、基础配置、优选地址和高级控制，窄屏下可以左右滑动。
+- 改过任何配置，底部保存条会提示「有未保存的修改」，也可以按 Ctrl+S 或 Cmd+S 保存。
+- 版式参照 Vercel 的 Geist 设计系统，每项设置一张卡片，说明放在卡片底栏。字体用 Geist 和 Geist Mono，和样式一起由面板自己下发，不加载 CDN。
+
 ## 更新与限制
 
 - 一键部署得到自己的仓库副本。更新面板源码需同步上游并重新部署；修改环境变量也要重新部署。
@@ -111,6 +125,8 @@ docker compose up -d --build
 npm ci
 npm test
 ```
+
+样式源文件是 `src/styles/theme.tailwind.css`，基于 Tailwind CSS 4。改完运行 `npm run build:css`，把生成的 `src/theme.css` 一起提交。运行时只读这份编译好的 CSS，部署不需要构建步骤。
 
 测试使用内存 KV 与本地隔离 Worker，不访问你的真实 Worker。`CFNEW_ALLOW_PRIVATE=yes` 仅供隔离测试，线上不要设置。
 

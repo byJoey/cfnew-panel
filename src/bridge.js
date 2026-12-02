@@ -79,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     actions.append(dismiss, ignore);
     notice.append(details, actions, storageError);
-    document.body.prepend(notice);
+    (document.querySelector('.cp-main') || document.body).prepend(notice);
   }
   const links = document.querySelectorAll('[onclick]');
   for (const link of links) {
@@ -89,4 +89,34 @@ document.addEventListener('DOMContentLoaded', () => {
       link.addEventListener('click', () => navigator.clipboard.writeText(window.CFNEW.subUrl));
     }
   }
+});
+// 外观：跟随系统、浅色、深色三选一，存在 localStorage；在 head 里执行，避免闪白
+const themeKey = 'cfnew-theme';
+const themeMedia = matchMedia('(prefers-color-scheme: dark)');
+const readTheme = () => { try { return localStorage.getItem(themeKey) || 'system'; } catch { return 'system'; } };
+const applyTheme = () => {
+  const mode = readTheme();
+  document.documentElement.classList.toggle('dark', mode === 'dark' || (mode === 'system' && themeMedia.matches));
+  document.querySelectorAll('[data-theme-set]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.themeSet === mode)));
+};
+applyTheme();
+themeMedia.addEventListener('change', applyTheme);
+// 顶栏显示当前 Worker 主机，目录跟随滚动高亮
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-theme-set]').forEach(button => button.addEventListener('click', () => {
+    try { button.dataset.themeSet === 'system' ? localStorage.removeItem(themeKey) : localStorage.setItem(themeKey, button.dataset.themeSet); } catch {}
+    applyTheme();
+  }));
+  applyTheme();
+  const hostLabel = document.getElementById('cpWorkerHost');
+  if (hostLabel) { try { hostLabel.textContent = new URL(window.CFNEW.host).host; } catch {} }
+  const links = [...document.querySelectorAll('.cp-nav a[href^="#"]')];
+  const targets = links.map(link => document.getElementById(link.getAttribute('href').slice(1))).filter(Boolean);
+  if (!targets.length || !('IntersectionObserver' in window)) return;
+  const mark = id => links.forEach(link => link.classList.toggle('is-active', link.getAttribute('href') === '#' + id));
+  const observer = new IntersectionObserver(entries => {
+    const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+    if (visible[0]) mark(visible[0].target.id);
+  }, { rootMargin: '-80px 0px -65% 0px' });
+  targets.forEach(target => observer.observe(target));
 });

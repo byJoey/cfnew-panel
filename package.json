@@ -7,12 +7,15 @@
   "scripts": {
     "start": "node src/server.mjs",
     "test": "CFNEW_TEST_CORE=./test/core-fixture.mjs node --test src/test/*.test.mjs",
-    "build:vercel": "node src/tools/build-vercel.mjs"
+    "build:vercel": "node src/tools/build-vercel.mjs",
+    "build:css": "tailwindcss -i src/styles/theme.tailwind.css -o src/theme.css --minify"
   },
   "engines": {
     "node": "22.x"
   },
   "devDependencies": {
-    "esbuild": "0.28.1"
+    "@tailwindcss/cli": "^4.3.5",
+    "esbuild": "0.28.1",
+    "tailwindcss": "^4.3.5"
   }
 }

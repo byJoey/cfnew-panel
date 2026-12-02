@@ -5,15 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <title>CFnew 独立面板</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2264%22%20height%3D%2264%22%3E%3Crect%20x%3D%22.75%22%20y%3D%22.75%22%20width%3D%2262.5%22%20height%3D%2262.5%22%20rx%3D%2214.5%22%20fill%3D%22%231d1d1f%22%20stroke%3D%22%233a3a3c%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M15%2022l11%2010-11%2010%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M33%2016.5v31%22%20stroke%3D%22%232997ff%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M40%2022l11%2010-11%2010%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<script>
+(()=>{const k='cfnew-theme',m=matchMedia('(prefers-color-scheme: dark)');const r=()=>{try{return localStorage.getItem(k)||'system'}catch{return'system'}};const a=()=>{const t=r();document.documentElement.classList.toggle('dark',t==='dark'||(t==='system'&&m.matches));document.querySelectorAll('[data-theme-set]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.themeSet===t)))};a();m.addEventListener('change',a);document.addEventListener('click',e=>{const b=e.target.closest('[data-theme-set]');if(!b)return;try{b.dataset.themeSet==='system'?localStorage.removeItem(k):localStorage.setItem(k,b.dataset.themeSet)}catch{}a()});document.addEventListener('DOMContentLoaded',a)})();
+</script>
 </head>
 <body class="landing">
+<header class="cp-header">
+  <div class="cp-header-row">
+    <span class="cp-brand"><svg class="cp-mark" viewBox="0 0 64 64" width="24" height="24" aria-hidden="true"><rect x=".75" y=".75" width="62.5" height="62.5" rx="14.5" fill="#1d1d1f" stroke="#3a3a3c" stroke-width="1.5"/><path d="M15 22l11 10-11 10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 16.5v31" stroke="#2997ff" stroke-width="6" stroke-linecap="round"/><path d="M40 22l11 10-11 10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>CFnew</span></span>
+    <div class="cp-header-meta">
+      <a href="https://github.com/byJoey/cfnew" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+      <div class="cp-theme" role="group" aria-label="外观"><button type="button" data-theme-set="system" aria-label="跟随系统"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg></button><button type="button" data-theme-set="light" aria-label="浅色"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3 3l1 1M12 12l1 1M3 13l1-1M12 4l1-1"/></svg></button><button type="button" data-theme-set="dark" aria-label="深色"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M13.5 9.5A5.5 5.5 0 0 1 6.5 2.5a5.5 5.5 0 1 0 7 7z"/></svg></button></div>
+    </div>
+  </div>
+</header>
 <main>
   <div class="header">
     <h1 class="title">连接你的 Worker</h1>
     <p class="subtitle">填写域名和 UUID 或自定义路径</p>
   </div>
   <div class="card">
-  <div class="brand">接入控制台</div>
+  
   <form action="/panel" method="get">
     <label for="host">Worker 域名</label>
     <input type="text" id="host" name="host" placeholder="worker.example.com" required autocomplete="off" spellcheck="false">

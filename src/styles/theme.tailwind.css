@@ -1,0 +1,309 @@
+/* 面板主题源文件，参照 Vercel Geist 设计系统（vercel.com/geist）的色板、尺寸和设置页结构。
+   改完运行 npm run build:css，生成 theme.css 一起提交；运行时不依赖 Tailwind。 */
+@import "tailwindcss";
+@source "../engine.mjs";
+@source "../index.html";
+@source "../bridge.js";
+@source "../server.mjs";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face { font-family: "Geist"; src: url("/fonts/geist.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Geist Mono"; src: url("/fonts/geist-mono.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+/* Geist 浅色：页面 #fafafa，卡片白，正文墨色 #171717，说明 #4d4d4d，发丝线 #ebebeb，链接蓝 #0070f3 */
+:root {
+  --page: #fafafa;
+  --card: #ffffff;
+  --fg: #171717;
+  --body: #4d4d4d;
+  --muted: #666666;
+  --faint: #8f8f8f;
+  --line: #ebebeb;
+  --line-strong: #c9c9c9;
+  --hover: #f2f2f2;
+  --link: #0070f3;
+  --link-soft: rgba(0, 112, 243, .16);
+  --primary: #171717;
+  --primary-hover: #383838;
+  --on-primary: #ffffff;
+  --ok: #297a3a;
+  --warn: #a35200;
+  --danger: #e5000f;
+  --toast: #171717;
+  --on-toast: #ededed;
+}
+/* Geist 深色：页面纯黑，卡片 #0a0a0a，正文 #ededed，说明 #a1a1a1 */
+.dark {
+  --page: #000000;
+  --card: #0a0a0a;
+  --fg: #ededed;
+  --body: #a1a1a1;
+  --muted: #8f8f8f;
+  --faint: #707070;
+  --line: #242424;
+  --line-strong: #3d3d3d;
+  --hover: #1a1a1a;
+  --link: #52a8ff;
+  --link-soft: rgba(82, 168, 255, .22);
+  --primary: #ededed;
+  --primary-hover: #cccccc;
+  --on-primary: #0a0a0a;
+  --ok: #62c073;
+  --warn: #f5a623;
+  --danger: #ff6166;
+  --toast: #ededed;
+  --on-toast: #0a0a0a;
+}
+/* 控制台脚本里写死的旧变量名 */
+:root, .dark {
+  --surface: var(--card); --surface-2: var(--page); --field: var(--card); --line-strong-old: var(--line-strong);
+  --text: var(--fg); --text-2: var(--body); --accent: var(--link);
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-fg: var(--fg);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-hover: var(--hover);
+  --color-link: var(--link);
+  --color-link-soft: var(--link-soft);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-on-primary: var(--on-primary);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-danger: var(--danger);
+  --font-sans: "Geist", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Vazirmatn", Tahoma, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "PingFang SC", monospace;
+}
+
+@layer base {
+  html { color-scheme: light; scroll-behavior: smooth; scroll-padding-top: 4rem; }
+  html.dark { color-scheme: dark; }
+  body { @apply bg-page text-fg font-sans text-sm leading-6 antialiased; font-feature-settings: "liga" 1, "calt" 1; }
+  a { @apply text-link; }
+  a:hover { @apply underline underline-offset-2; }
+  :focus-visible { @apply outline-none ring-2 ring-link ring-offset-2 ring-offset-page; }
+  input[type=text], input[type=number], input:not([type]), select, textarea {
+    @apply h-10 w-full rounded-md border border-line bg-card px-3 text-sm text-fg transition-[border-color,box-shadow] duration-150
+      placeholder:text-faint hover:border-line-strong focus:border-muted focus:outline-none focus:ring-3 focus:ring-link-soft
+      disabled:cursor-not-allowed disabled:bg-page disabled:text-faint;
+  }
+  select { @apply cursor-pointer pr-8; }
+  textarea { @apply h-auto py-2.5 font-mono text-[13px] leading-6; }
+  input[type=checkbox], input[type=radio] { @apply size-4 shrink-0 cursor-pointer accent-primary; }
+  #customDNS, #customECHDomain, #customIP, #yxURL, #socksConfig, #scu, #customPath, #tp, #latencyTestInput, #fetchURLInput,
+  #latencyTestPort, #testThreads, #randomIPCount { @apply font-mono text-[13px]; }
+}
+
+@layer components {
+  .ok { @apply text-ok; } .warn { @apply text-warn; } .danger { @apply text-danger; }
+  .cp-visually-hidden { @apply sr-only; }
+
+  /* 按钮：Geist 应用内按钮，6px 圆角，主按钮墨色 */
+  .btn, .release-actions button, .release-downloads a, #deleteNode {
+    @apply inline-flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-md border border-line bg-card px-3
+      text-sm font-medium whitespace-nowrap text-fg transition-colors hover:bg-hover hover:no-underline disabled:pointer-events-none disabled:opacity-50;
+  }
+  .btn-primary { @apply border-primary bg-primary text-on-primary hover:border-primary-hover hover:bg-primary-hover; }
+  .btn-danger, #deleteNode { @apply text-danger; }
+  .btn-sm { @apply h-7 px-2 text-xs; }
+
+  /* 顶栏：品牌 / Worker 面包屑，右侧语言和外观；下面一行是吸顶标签页 */
+  .cp-header { @apply border-line bg-card; }
+  .cp-header-row { @apply mx-auto flex h-16 max-w-[928px] items-center gap-3 px-6; }
+  .cp-brand { @apply flex items-center gap-2 text-[15px] font-semibold tracking-tight text-fg hover:no-underline; }
+  .cp-mark { @apply size-6 shrink-0; }
+  .cp-slash { @apply text-xl font-light text-line-strong; }
+  .cp-host { @apply min-w-0 truncate font-mono text-[13px] text-body; }
+  .cp-header-meta { @apply ml-auto flex shrink-0 items-center gap-2; }
+  .cp-lang select { @apply h-8 w-auto rounded-md py-0 pl-2.5 text-[13px]; }
+  .cp-theme { @apply inline-flex h-8 items-center gap-0.5 rounded-full border border-line p-0.5; }
+  .cp-theme button { @apply grid size-[26px] cursor-pointer place-items-center rounded-full text-muted transition-colors hover:text-fg; }
+  .cp-theme button[aria-pressed=true] { @apply bg-hover text-fg ring-1 ring-line; }
+  .cp-tabs { @apply sticky top-0 z-30 border-b border-line bg-card/90 backdrop-blur-md; }
+  .cp-tabs-inner { @apply mx-auto flex h-12 max-w-[928px] items-stretch gap-1 overflow-x-auto px-[14px]; scrollbar-width: none; }
+  .cp-tabs a { @apply relative flex items-center rounded-md px-2.5 text-sm whitespace-nowrap text-muted transition-colors hover:text-fg hover:no-underline; }
+  .cp-tabs a::after { content: ""; @apply absolute inset-x-2 -bottom-px h-0.5 rounded-full bg-transparent; }
+  .cp-tabs a.is-active { @apply text-fg; }
+  .cp-tabs a.is-active::after { @apply bg-fg; }
+
+  /* 页头：整条白底，下面发丝线 */
+  .cp-shell { @apply mx-auto max-w-[928px] px-6 pb-36; }
+  .cp-main { @apply mx-auto; }
+  .header { @apply mb-10 border-b border-line bg-card py-10; margin-inline: calc(50% - 50vw); padding-inline: calc(50vw - 50%); }
+  .title { @apply m-0 text-[32px] leading-10 font-semibold tracking-[-0.04em]; }
+  .subtitle { @apply mt-1.5 mb-0 text-base text-body; }
+
+  /* 卡片：白底、发丝线、8px 圆角，不用大阴影 */
+  .card { @apply mb-8 rounded-lg border border-line bg-card p-6; }
+  .card-title { @apply m-0 text-xl font-semibold tracking-[-0.02em]; }
+  .card-desc { @apply mt-1 mb-6 text-sm text-body; }
+  .card-desc:empty { @apply mb-5; }
+
+  /* 配置区按 Vercel 设置页排：外层不当卡片，每一项设置各自一张卡，说明放进卡片底栏 */
+  #configCard { @apply border-0 bg-transparent p-0; }
+  #configCard > .card-title { @apply text-2xl; }
+  #kvStatus { @apply mb-6 rounded-lg border border-line bg-card px-4 py-3 text-sm; }
+  #configContent form { @apply m-0!; }
+  #configContent form > div {
+    @apply mb-6 overflow-hidden rounded-lg border border-line bg-card p-6;
+  }
+  #configContent form > div > small:last-child, #configContent form > div > .cp-foot {
+    @apply -mx-6 mt-6 -mb-6 block border-t border-line bg-page px-6 py-3.5 text-sm leading-5 text-body;
+  }
+  #configContent form > div > .field-label:first-child { @apply mb-1 text-base font-semibold; }
+  #configContent form > div > .field-label:first-child + :is(input, select, textarea) { @apply mt-4; }
+  #configContent form > div > :is(input[type=text], select) { @apply max-w-md; }
+  #configContent form > div > #customHomepage, #configContent form > div > #scu, #configContent form > div > #yxURL,
+  #configContent form > div > #socksConfig { @apply max-w-xl; }
+  .field-label { @apply mb-1.5 block text-[13px] font-medium text-fg; }
+  .card small { @apply mt-1.5 block text-[13px] leading-5 text-body; }
+  .hint-warn, .card small .warn { @apply text-warn!; }
+  .section-head { @apply mt-14 mb-6 text-2xl font-semibold tracking-[-0.02em]; }
+
+  /* 勾选列表：做成带分隔线的行 */
+  .panel-box { @apply mt-4 overflow-hidden rounded-md border border-line bg-card p-0; }
+  .panel-box > div { @apply border-t border-line px-4 py-3; }
+  .panel-box > div:first-child { @apply border-t-0; }
+  .panel-box > small { @apply m-0! border-t border-line bg-page px-4 py-3; }
+  .panel-box .field-label { @apply text-[13px]; }
+  .panel-box div:has(> .field-label) + div, .panel-box > div > div + div { @apply mt-4; }
+  .check { @apply flex cursor-pointer items-center gap-3 text-sm text-fg; }
+  .panel-box div[style*="flex"] { @apply gap-2! items-end!; }
+  .panel-box > .check { @apply px-4 py-3; }
+  .panel-box div[style*="flex"] .check { @apply rounded-md border border-line px-3 py-1.5 has-[:checked]:border-line-strong has-[:checked]:bg-hover; }
+  .panel-box > div:has(#tp) { @apply bg-page/60; }
+
+  /* 延迟测试本身就是 form 里的一张卡 */
+  #configContent form > div.panel-box { @apply mt-0 p-6; }
+  #configContent form > div.panel-box > div { @apply border-0 px-0 py-0; }
+  #configContent form > div.panel-box > .section-head { @apply mt-0 mb-1 text-base; }
+  #configContent form > div.panel-box > small:nth-child(2) { @apply m-0! mb-4! border-0 bg-transparent p-0 text-body; }
+  #configContent form > div.panel-box > div + div { @apply mt-3; }
+
+  /* 订阅客户端：等宽字体的按钮格 */
+  .client-grid { @apply grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4; }
+  .client-btn {
+    @apply h-10 cursor-pointer rounded-md border border-line bg-card px-3 font-mono text-[13px] font-medium tracking-tight text-fg transition-colors
+      hover:border-line-strong hover:bg-hover;
+  }
+  #clientSubscriptionUrl { @apply mt-4 rounded-md border border-line bg-page px-3 py-2.5 font-mono text-xs break-all text-body; }
+  #clientSubscriptionUrl:empty { display: none; }
+
+  /* 运行状态：两列键值格 */
+  #systemStatus { @apply grid gap-px overflow-hidden rounded-md border border-line bg-line p-0 sm:grid-cols-2; }
+  #systemStatus > div { @apply m-0 border-0 bg-card px-4 py-3.5 text-[13px] text-muted; }
+  #systemStatus > div > span { @apply mt-1 block text-sm font-medium; }
+  #systemStatus > #selectionLogic { @apply sm:col-span-2; }
+
+  .cp-cpu-setting { @apply mb-6 rounded-lg border border-line bg-card p-6; }
+  .cp-cpu-switch { @apply inline-flex cursor-pointer items-center gap-3 text-base font-semibold; }
+  .cp-cpu-switch:has(input:disabled) { @apply cursor-not-allowed opacity-60; }
+  #freeCpuHint { @apply -mx-6 mt-6 -mb-6 border-t border-line bg-page px-6 py-3.5 text-sm; }
+
+  /* 测速结果 */
+  #latencyTestStatus { @apply mt-3 text-sm text-body; }
+  #latencyTestResults { @apply mt-4; }
+  #latencyResultsList { @apply rounded-md border border-line bg-card px-2 py-1 font-mono text-[13px]; }
+  #latencyResultsList > div { @apply border-b! border-line!; }
+  #latencyResultsList > div:last-child { @apply border-b-0!; }
+  #cityFilterContainer { @apply mb-3 rounded-md border border-line bg-page p-3; }
+  #cityCheckboxesContainer label { @apply border-line! bg-card! text-fg!; }
+
+  /* 当前配置：终端风格的代码块 */
+  #currentConfig, #pathTypeInfo { @apply mt-4 rounded-lg border border-line bg-card px-5 py-4 font-mono text-xs leading-6 break-words text-body; }
+  #pathTypeInfo > div:first-child { @apply mb-1.5 font-sans text-sm font-semibold text-fg; }
+  #statusMessage { @apply mt-4 rounded-md border border-line bg-card px-3 py-2 text-sm; }
+
+  /* 相关链接：页脚 */
+  #secLinks { @apply mt-16 rounded-none border-0 border-t border-line bg-transparent px-0 pt-8 pb-0; }
+  #secLinks .card-title { @apply font-mono text-[11px] font-medium tracking-[0.08em] text-muted uppercase; }
+  #secLinks > div { @apply mt-3 flex flex-wrap gap-x-6 gap-y-2 text-sm; }
+  #secLinks a { @apply text-body hover:text-fg; }
+
+  /* 内核版本提示：Geist Banner 的样子 */
+  #coreVersionStatus { @apply mb-8 rounded-lg border border-warn/40 bg-warn/5 px-5 py-4 text-sm; }
+  #coreVersionStatus strong { @apply block text-[15px] font-semibold; }
+  #coreVersionStatus > div { @apply font-mono text-xs text-muted; }
+  #coreVersionStatus p { @apply my-1.5 text-body; }
+  #coreVersionStatus summary { @apply mt-1.5 cursor-pointer text-fg; }
+  #coreVersionStatus ul { @apply my-2 list-disc pl-5 text-body; }
+  .release-downloads, .release-actions { @apply mt-3 flex flex-wrap gap-2; }
+
+  /* 底部保存条：和内容同宽的浮层 */
+  .cp-action-bar { @apply fixed inset-x-0 bottom-5 z-40 mx-auto flex w-[min(880px,calc(100vw-2.5rem))] items-center justify-end gap-2 rounded-xl border border-line bg-card/95 px-4 py-3 shadow-[0_8px_30px_rgba(0,0,0,0.08)] backdrop-blur-md; }
+  .dark .cp-action-bar { @apply shadow-[0_8px_30px_rgba(0,0,0,0.6)]; }
+  .cp-action-bar::before { content: "所有修改保存后生效"; @apply mr-auto text-sm text-muted; }
+  .cp-action-bar.cp-dirty::before { content: "有未保存的修改"; @apply font-medium text-fg; }
+  html[dir=rtl] .cp-action-bar::before, html[dir=rtl] .cp-action-bar.cp-dirty::before { content: ""; }
+  .cp-action-btn, .cp-fab-save { @apply relative inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-md border border-line bg-card px-3 text-sm font-medium text-fg hover:bg-hover; }
+  .cp-action-btn > span[aria-hidden] { display: none; }
+  .cp-action-btn-danger { @apply text-danger; }
+  .cp-fab-save { @apply order-last border-primary bg-primary text-on-primary hover:border-primary-hover hover:bg-primary-hover; }
+  .cp-fab-icon { display: none; }
+  .cp-fab-dot { @apply hidden size-1.5 rounded-full bg-link; }
+  .cp-dirty .cp-fab-dot { @apply inline-block; }
+  .cp-action-btn-saving { @apply pointer-events-none opacity-60; }
+  .cp-action-status { @apply pointer-events-none fixed bottom-24 left-1/2 z-40 -translate-x-1/2 translate-y-1 rounded-md bg-[var(--toast)] px-3 py-1.5 text-[13px] text-[var(--on-toast)] opacity-0 transition; }
+  .cp-action-status.cp-show { @apply translate-y-0 opacity-100; }
+  .cp-action-status.cp-err { @apply bg-danger text-white; }
+
+  /* 通知：Geist Toast，深色底 */
+  .cp-toast-stack { @apply fixed right-5 bottom-24 z-50 flex w-[min(22rem,calc(100vw-2rem))] flex-col gap-2; }
+  .cp-toast { @apply flex translate-y-1 items-start gap-3 rounded-lg bg-[var(--toast)] p-3.5 text-[var(--on-toast)] opacity-0 shadow-lg transition; }
+  .cp-toast.cp-show { @apply translate-y-0 opacity-100; }
+  .cp-toast.cp-hide { @apply translate-y-1 opacity-0; }
+  .cp-toast-icon { @apply mt-0.5 grid size-4 shrink-0 place-items-center rounded-full bg-link text-[10px] font-bold text-white; }
+  .cp-toast-success .cp-toast-icon { @apply bg-ok; }
+  .cp-toast-warn .cp-toast-icon { @apply bg-warn; }
+  .cp-toast-error .cp-toast-icon { @apply bg-danger; }
+  .cp-toast-body { @apply min-w-0 flex-1; }
+  .cp-toast-title { @apply text-sm font-medium; }
+  .cp-toast-msg { @apply text-[13px] break-words opacity-75; }
+  .cp-toast-close { @apply cursor-pointer rounded px-1 text-xs opacity-60 hover:opacity-100; }
+
+  /* 登录页：参照 Vercel 登录页，白底居中，不套卡片 */
+  .landing { @apply min-h-svh bg-card; }
+  .landing .cp-header { @apply border-b border-line; }
+  .landing main { @apply mx-auto w-full max-w-[400px] px-6 pt-[14vh] pb-16; }
+  .landing .header { @apply m-0 mb-8 border-0 bg-transparent p-0 text-center; }
+  .landing .title { @apply text-[32px]; }
+  .landing .subtitle { @apply text-body; }
+  .landing .card { @apply m-0 border-0 bg-transparent p-0; }
+  .landing .brand { @apply hidden; }
+  .landing form { @apply flex flex-col; }
+  .landing label { @apply mb-1.5 text-[13px] font-medium; }
+  .landing input:not([type=checkbox]) { @apply mb-4 h-12 font-mono text-sm; }
+  .landing .remember { @apply mb-5 inline-flex cursor-pointer items-center gap-2 font-normal text-body; }
+  .landing .history-row { @apply mb-3 flex gap-2; }
+  .landing .history-row select { @apply h-10 min-w-0 flex-1; }
+  .landing #deleteNode { @apply h-10; }
+  .landing button[type=submit] { @apply h-12 cursor-pointer rounded-md border-0 bg-primary text-[15px] font-medium text-on-primary transition-colors hover:bg-primary-hover; }
+  .landing small { @apply mt-4 block text-center text-[13px] text-muted; }
+  .landing #historyStatus { @apply mt-0 mb-3 text-left; }
+  #panelVersion { @apply mt-10 block text-center font-mono text-xs text-faint; }
+  .landing main > p { @apply text-body; }
+
+  @media (max-width: 640px) {
+    .cp-header-row, .cp-shell { @apply px-4; }
+    .cp-header-row { @apply h-14; }
+    .cp-host, .cp-slash { @apply hidden; }
+    .card, #configContent form > div, .cp-cpu-setting { @apply p-4; }
+    #configContent form > div > small:last-child, #freeCpuHint { @apply -mx-4 mt-4 -mb-4 px-4; }
+    .header { @apply py-7; }
+    .title { @apply text-[26px]; }
+    .cp-action-bar { @apply bottom-3 w-[calc(100vw-1.5rem)] px-3; }
+    .cp-action-bar::before { display: none; }
+    .cp-fab-save { @apply flex-1 justify-center; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+}
