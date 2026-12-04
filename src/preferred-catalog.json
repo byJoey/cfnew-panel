@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "domains": [
+    "ip.skk.moe",
+    "www.galgamex.net",
+    "ikankeji.com",
+    "101yaoye.com",
+    "cf.xreak.top",
+    "cloudflare.19931110.xyz",
+    "img.css.sd",
+    "cf.cloudflare.182682.xyz",
+    "cf.777791.xyz",
+    "w3.org",
+    "www.5h.com",
+    "cnllm.com",
+    "china-telecom.cname.cloudflare.468123.xyz",
+    "cf.qq.ms",
+    "cf-cname.xingpingcn.top",
+    "cfyx.qdqqd.com",
+    "www.mlkj888.com",
+    "cfplus.255520.xyz",
+    "cf.legspcpd.top",
+    "kniu.cc",
+    "china-mobile.cname.cloudflare.468123.xyz",
+    "cf.468123.xyz",
+    "youxuan.cf.123456.xyz",
+    "cf.877771.xyz",
+    "cdn.7zz.cn",
+    "cdn.jwcmdr.top",
+    "comet57.cf.090227.xyz",
+    "cd.cloudflare.19931110.xyz",
+    "cloudflare.182682.xyz",
+    "ip.sb",
+    "cdn.ddeed.de",
+    "yx.ars.cc.cd",
+    "www.hugedomains.com",
+    "codeforces.com",
+    "iphey.com",
+    "npmjs.com",
+    "sellerlogic.com",
+    "china-unicom.cname.cloudflare.468123.xyz",
+    "harbor58.cf.123456.xyz",
+    "codexradar.com",
+    "9mod.com",
+    "www.timbuktutravel.com",
+    "yg1.ygkkk.dpdns.org",
+    "cloudflare.468123.xyz",
+    "cf.553314.xyz",
+    "v.recipes",
+    "api.uniapi.io",
+    "singapore.com",
+    "dx.doi.org",
+    "yg8.ygkkk.dpdns.org",
+    "warframe.market",
+    "i.loli.net",
+    "visa.com",
+    "www.whoer.net",
+    "www.speedtest.net",
+    "www.npmjs.com",
+    "www.ventusky.com",
+    "www.bangbenjiaju.com",
+    "cf.vvhan.com",
+    "worldvectorlogo.com",
+    "www.spaceship.com",
+    "gamebanana.com",
+    "tailwindcss.com",
+    "time.is",
+    "cfsaas.080112.xyz",
+    "www.postman.com",
+    "redis.io",
+    "debot.ai",
+    "mvnrepository.com",
+    "yg3.ygkkk.dpdns.org",
+    "cloudflare-ip.mofashi.ltd",
+    "cf.v8.longsays.com",
+    "constitution.congress.gov",
+    "cloudflare.tv",
+    "packtpub.com",
+    "m.iyf.tv",
+    "www.mfyx.cn",
+    "www.itedev.com",
+    "s.ee",
+    "smapi.xystem138.com",
+    "obsidian.md",
+    "use.fontawesome.com",
+    "delta68.cf.090227.xyz",
+    "icook.tw",
+    "help.kolet.com",
+    "www.acces-maroc.ma",
+    "store.ubi.com",
+    "staticdelivery.nexusmods.com",
+    "nexusmods.com",
+    "www.leics.police.uk",
+    "resources.biginterview.com",
+    "www.xiaoshuofen.com",
+    "www.blibli.com",
+    "www.dg22.top",
+    "1.cloudflare.19931110.xyz",
+    "db-ip.com",
+    "www.wto.org",
+    "coreweave.com",
+    "www.sofi.com",
+    "www.deepl.com"
+  ],
+  "ips": [
+    "172.64.159.79",
+    "172.64.150.64",
+    "172.64.144.224",
+    "172.64.42.1",
+    "104.18.40.77",
+    "172.64.155.159",
+    "172.64.152.94",
+    "162.159.60.59",
+    "172.64.156.99",
+    "172.64.147.110",
+    "104.18.40.189",
+    "162.159.35.20",
+    "172.64.156.156",
+    "104.18.46.111",
+    "104.18.40.152",
+    "172.64.147.67",
+    "104.18.33.225",
+    "172.64.158.29",
+    "104.18.39.78",
+    "104.18.46.37",
+    "108.162.198.89",
+    "162.159.60.239",
+    "104.18.42.221",
+    "162.159.60.46",
+    "162.159.160.235",
+    "172.64.159.151",
+    "172.64.156.112",
+    "104.18.45.223",
+    "172.64.145.42",
+    "172.64.156.130",
+    "104.18.43.202",
+    "172.64.147.104",
+    "104.18.46.234",
+    "104.18.32.213",
+    "172.64.159.26",
+    "172.64.154.204",
+    "172.64.153.226",
+    "162.159.21.120",
+    "172.64.153.173",
+    "172.64.154.211",
+    "172.64.145.144",
+    "172.65.230.154",
+    "172.64.146.28",
+    "172.64.153.45",
+    "104.18.37.51",
+    "104.21.37.173",
+    "104.21.86.222",
+    "172.67.164.42",
+    "172.67.180.98",
+    "104.22.19.135",
+    "104.16.208.186",
+    "104.16.205.170",
+    "104.18.251.183",
+    "104.16.149.120",
+    "172.67.150.236",
+    "104.17.194.3",
+    "104.17.102.82",
+    "104.17.242.219",
+    "172.66.40.44",
+    "104.16.5.2",
+    "104.21.27.129",
+    "104.16.82.148",
+    "172.67.209.211",
+    "104.16.191.225",
+    "172.65.229.90",
+    "104.17.135.91",
+    "172.67.159.207",
+    "104.18.79.115",
+    "172.67.169.35",
+    "172.65.35.219",
+    "104.16.78.13",
+    "104.18.23.245",
+    "172.65.230.19",
+    "104.20.109.0",
+    "172.64.146.21",
+    "172.67.2.217",
+    "104.18.120.50",
+    "104.18.191.123",
+    "104.19.33.71",
+    "104.18.154.56",
+    "172.65.37.118",
+    "104.22.29.75",
+    "172.67.144.64",
+    "104.18.218.250",
+    "104.22.14.8",
+    "104.21.78.120",
+    "104.18.141.244",
+    "104.17.110.123",
+    "104.17.156.93",
+    "104.18.111.51",
+    "104.16.218.201",
+    "104.19.183.84"
+  ],
+  "defaultIpv4": [
+    {
+      "ip": "104.17.154.52",
+      "isp": "移动",
+      "colo": "HKG"
+    },
+    {
+      "ip": "104.17.185.115",
+      "isp": "移动",
+      "colo": "HKG"
+    },
+    {
+      "ip": "104.19.146.82",
+      "isp": "移动",
+      "colo": "HKG"
+    },
+    {
+      "ip": "104.16.151.87",
+      "isp": "移动",
+      "colo": "HKG"
+    },
+    {
+      "ip": "104.18.35.72",
+      "isp": "移动",
+      "colo": "HKG"
+    },
+    {
+      "ip": "104.17.139.199",
+      "isp": "联通",
+      "colo": "SJC"
+    },
+    {
+      "ip": "104.26.10.86",
+      "isp": "联通",
+      "colo": "HKG"
+    },
+    {
+      "ip": "162.159.160.169",
+      "isp": "联通",
+      "colo": "FRA"
+    },
+    {
+      "ip": "104.21.37.46",
+      "isp": "联通",
+      "colo": "HKG"
+    },
+    {
+      "ip": "104.17.143.68",
+      "isp": "联通",
+      "colo": "SJC"
+    },
+    {
+      "ip": "104.18.38.252",
+      "isp": "电信",
+      "colo": "SIN"
+    },
+    {
+      "ip": "172.64.152.128",
+      "isp": "电信",
+      "colo": "SIN"
+    },
+    {
+      "ip": "104.18.32.120",
+      "isp": "电信",
+      "colo": "SIN"
+    },
+    {
+      "ip": "172.64.147.237",
+      "isp": "电信",
+      "colo": "SIN"
+    },
+    {
+      "ip": "104.18.40.56",
+      "isp": "电信",
+      "colo": "SIN"
+    }
+  ],
+  "defaultIpv6": [
+    {
+      "ip": "2606:4700:90cd::3f37:396e",
+      "isp": "移动",
+      "colo": "CDG"
+    },
+    {
+      "ip": "2606:4700:8dd4::bd96:f377",
+      "isp": "移动",
+      "colo": "CDG"
+    },
+    {
+      "ip": "2606:4700:83b1::9cf1:6a1a",
+      "isp": "移动",
+      "colo": "MAA"
+    },
+    {
+      "ip": "2606:4700:83b8::b0f:76eb",
+      "isp": "移动",
+      "colo": "MAA"
+    },
+    {
+      "ip": "2606:4700:8ca5::4afb:3975",
+      "isp": "移动",
+      "colo": "BOM"
+    },
+    {
+      "ip": "2606:4700:8ca4::4c4a:d2e8",
+      "isp": "联通",
+      "colo": "BOM"
+    },
+    {
+      "ip": "2606:4700:9c67::276:6e0e",
+      "isp": "联通",
+      "colo": "AMS"
+    },
+    {
+      "ip": "2606:4700:9646::6934:e368",
+      "isp": "联通",
+      "colo": "AMS"
+    },
+    {
+      "ip": "2606:4700:8d74::fc9:a5a6",
+      "isp": "联通",
+      "colo": "AMS"
+    },
+    {
+      "ip": "2606:4700:9763::c5dc:5c62",
+      "isp": "联通",
+      "colo": "AMS"
+    },
+    {
+      "ip": "2606:4700:440a::1aa8:4251",
+      "isp": "电信",
+      "colo": "SIN"
+    },
+    {
+      "ip": "2606:4700:440b::3a8d:2617",
+      "isp": "电信",
+      "colo": "SIN"
+    },
+    {
+      "ip": "2a06:98c1:3100::c126:dfcd",
+      "isp": "电信",
+      "colo": "SIN"
+    },
+    {
+      "ip": "2606:4700:440c::fa2a:15f7",
+      "isp": "电信",
+      "colo": "SIN"
+    },
+    {
+      "ip": "2606:4700:8dd0::576b:127b",
+      "isp": "电信",
+      "colo": "FRA"
+    }
+  ]
+}

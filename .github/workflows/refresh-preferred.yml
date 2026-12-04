@@ -1,0 +1,46 @@
+name: 更新 CFnew 优选榜单
+
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-preferred
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'byJoey/cfnew-panel'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright@1.65.2
+      - run: npx playwright install --with-deps chromium
+      - name: 抓取并发布榜单
+        run: |
+          snapshot="$RUNNER_TEMP/preferred-catalog.json"
+          cp src/preferred-catalog.json "$snapshot"
+          if git fetch --no-tags origin refs/heads/preferred-data:refs/remotes/origin/preferred-data; then
+            git show refs/remotes/origin/preferred-data:preferred-catalog.json > "$snapshot"
+          fi
+          node src/tools/refresh-preferred.mjs "$snapshot"
+          if git show-ref --verify --quiet refs/remotes/origin/preferred-data; then
+            git switch --detach refs/remotes/origin/preferred-data
+          else
+            git switch --orphan preferred-data
+          fi
+          cp "$snapshot" preferred-catalog.json
+          git add preferred-catalog.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m '更新优选榜单'
+          git push origin HEAD:refs/heads/preferred-data

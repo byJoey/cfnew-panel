@@ -1,7 +1,9 @@
 // 从 main 的页面与订阅函数拆出；每次调用的配置相互隔离。
 import { isIP } from 'node:net';
 import { buildSingboxConfig, normalizeNodeNames } from './singbox.mjs';
-export function createSubscriptionEngine(config, uuid) {
+import { bundledCatalog, formatPreferredSelection, parsePreferredSelection, preferredLimits, selectPreferredIps, uniquePreferredLinks } from './preferred-sources.mjs';
+export function createSubscriptionEngine(config, uuid, options = {}) {
+const catalog = options.catalog || (() => bundledCatalog);
 const 基础64文本解码器 = new TextDecoder();
 
 function 解码64(文本) {
@@ -281,51 +283,16 @@ let 备用地址列表 = [{
   port: 443
 }];
 
-const 直连域名列表 = [{
-  name: "cloudflare.182682.xyz",
-  domain: "cloudflare.182682.xyz"
-}, {
-  name: "speed.marisalnc.com",
-  domain: "speed.marisalnc.com"
-}, {
-  domain: "freeyx.cloudflare88.eu.org"
-}, {
-  domain: "bestcf.top"
-}, {
-  domain: "cdn.2020111.xyz"
-}, {
-  domain: "cfip.cfcdn.vip"
-}, {
-  domain: "cf.0sm.com"
-}, {
-  domain: "cf.090227.xyz"
-}, {
-  domain: "cf.zhetengsha.eu.org"
-}, {
-  domain: "cloudflare.9jy.cc"
-}, {
-  domain: "cf.zerone-cdn.pp.ua"
-}, {
-  domain: "cfip.1323123.xyz"
-}, {
-  domain: "cnamefuckxxs.yuchen.icu"
-}, {
-  domain: "cloudflare-ip.mofashi.ltd"
-}, {
-  domain: "115155.xyz"
-}, {
-  domain: "cname.xirancdn.us"
-}, {
-  domain: "f3058171cad.002404.xyz"
-}, {
-  domain: "8.889288.xyz"
-}, {
-  domain: "cdn.tzpro.xyz"
-}, {
-  domain: "cf.877771.xyz"
-}, {
-  domain: "xn--b6gac.eu.org"
-}];
+const 直连域名列表 = [
+  'cloudflare.182682.xyz',
+  'cf.0sm.com',
+  'cf.090227.xyz',
+  'cfip.1323123.xyz',
+  'cnamefuckxxs.yuchen.icu',
+  'cloudflare-ip.mofashi.ltd',
+  'cdn.tzpro.xyz',
+  'cf.877771.xyz',
+];
 
 const 错误_无效代理地址 = atob('SW52YWxpZCBTT0NLUyBhZGRyZXNzIGZvcm1hdA==');
 
@@ -1112,7 +1079,7 @@ async function 生成家宽链式值(链接列表) {
 
 async function 处理订阅请求(请求507, 用户506, 网址505 = null) {
   if (!网址505) 网址505 = new URL(请求507.url);
-  const 最终链接列表 = [];
+  let 最终链接列表 = [];
   const 工作器域名504 = 网址505.hostname;
   const 目标503 = 网址505.searchParams.get('target') || 'base64';
   const 家宽目标 = ['vg', 'jk', 解码64('amlha3Vhbg==')].includes(目标503.toLowerCase());
@@ -1192,66 +1159,26 @@ async function 处理订阅请求(请求507, 用户506, 网址505 = null) {
       await 添加节点列表来源列表(自定义域名列表);
     }
   } else {
+    const 优选 = parsePreferredSelection(优选地址源, preferredLimits);
+    const 需要IP = 启用优选地址 && (优选.ip || !优选.urls);
+    const [榜单, 在线列表] = await Promise.all([
+      需要IP || (启用优选域名 && 优选.domain) ? catalog() : null,
+      启用仓库优选 && 优选.urls ? 获取值解析新地址列表(优选.urls) : [],
+    ]);
     if (启用优选域名) {
-      const 域名列表 = 直连域名列表.map(丁值491 => ({
-        ip: 丁值491.domain,
-        isp: 丁值491.name || 丁值491.domain
-      }));
+      const 域名列表 = 优选.domain
+        ? 榜单.domains.slice(0, Number(优选.domain)).map(ip => ({ ip, port: 443 }))
+        : 直连域名列表.map(ip => ({ ip }));
       await 添加节点列表来源列表(域名列表);
     }
-    if (启用优选地址) {
-      if (!优选地址源) {
-        try {
-          const 值地址列表490 = await 获取值地址列表();
-          if (值地址列表490.length > 0) {
-            await 添加节点列表来源列表(值地址列表490);
-          }
-        } catch (错误489) {
-          if (!当前工作器地区) {
-            当前工作器地区 = 'CF';
-          }
-          const 值备用地址488 = await 获取值备用地址(当前工作器地区);
-          if (值备用地址488) {
-            回退地址 = 值备用地址488.domain + ':' + 值备用地址488.port;
-            const 备用列表487 = [{
-              ip: 值备用地址488.domain,
-              isp: 解码64('UHJveHlJUC0=') + 当前工作器地区
-            }];
-            await 添加节点列表来源列表(备用列表487);
-          }
-        }
-      }
-    }
-    if (启用仓库优选) {
-      try {
-        const 新地址列表 = await 获取值解析新地址列表();
-        if (新地址列表.length > 0) {
-          if (启用明文) {
-            最终链接列表.push(...生成链接列表来源新地址列表(新地址列表, 用户506, 工作器域名504, 加密客户端问候配置501, false, 别名命名器502));
-          }
-          if (启用木马) {
-            最终链接列表.push(...(await 生成木马链接列表来源新地址列表(新地址列表, 用户506, 工作器域名504, 加密客户端问候配置501, false, 别名命名器502)));
-          }
-          if (启用扩展传输) {
-            最终链接列表.push(...生成扩展超文本链接列表来源源(新地址列表, 用户506, 工作器域名504, 加密客户端问候配置501, false, 别名命名器502));
-          }
-        }
-      } catch (错误486) {
-        if (!当前工作器地区) {
-          当前工作器地区 = 'CF';
-        }
-        const 值备用地址485 = await 获取值备用地址(当前工作器地区);
-        if (值备用地址485) {
-          回退地址 = 值备用地址485.domain + ':' + 值备用地址485.port;
-          const 备用列表 = [{
-            ip: 值备用地址485.domain,
-            isp: 解码64('UHJveHlJUC0=') + 当前工作器地区
-          }];
-          await 添加节点列表来源列表(备用列表);
-        }
-      }
+    if (需要IP) await 添加节点列表来源列表(selectPreferredIps(榜单, 优选.ip, 键值配置));
+    if (在线列表.length) {
+      if (启用明文) 最终链接列表.push(...生成链接列表来源新地址列表(在线列表, 用户506, 工作器域名504, 加密客户端问候配置501, false, 别名命名器502));
+      if (启用木马) 最终链接列表.push(...(await 生成木马链接列表来源新地址列表(在线列表, 用户506, 工作器域名504, 加密客户端问候配置501, false, 别名命名器502)));
+      if (启用扩展传输) 最终链接列表.push(...生成扩展超文本链接列表来源源(在线列表, 用户506, 工作器域名504, 加密客户端问候配置501, false, 别名命名器502));
     }
   }
+  最终链接列表 = uniquePreferredLinks(最终链接列表);
   if (最终链接列表.length === 0) {
     const 错误备注 = "所有节点获取失败";
     const 协议484 = atob('dmxlc3M=');
@@ -1504,59 +1431,6 @@ async function 生成木马链接列表来源源(列表455, 用户454, 工作器
 }
 
 
-async function 获取值地址列表() {
-  const 值4网址1 = "https://www.wetest.vip/page/cloudflare/address_v4.html";
-  const 值6网址1 = "https://www.wetest.vip/page/cloudflare/address_v6.html";
-  const 值4已启用 = 获取配置值('ipv4', '') === '' || 获取配置值('ipv4', 'yes') !== 'no';
-  const 值6已启用 = 获取配置值('ipv6', '') === '' || 获取配置值('ipv6', 'yes') !== 'no';
-  const 值值432 = 获取配置值('ispMobile', '') === '' || 获取配置值('ispMobile', 'yes') !== 'no';
-  const 值值431 = 获取配置值('ispUnicom', '') === '' || 获取配置值('ispUnicom', 'yes') !== 'no';
-  const 值值430 = 获取配置值('ispTelecom', '') === '' || 获取配置值('ispTelecom', 'yes') !== 'no';
-  try {
-    const [值4列表, 值6列表] = await Promise.all([
-      值4已启用 ? 获取值解析值(值4网址1) : Promise.resolve([]),
-      值6已启用 ? 获取值解析值(值6网址1) : Promise.resolve([])
-    ]);
-    return [...值4列表, ...值6列表].filter(项目429 => {
-      const 本地值428 = 项目429.isp || '';
-      if (本地值428.includes('移动') && !值值432) return false;
-      if (本地值428.includes('联通') && !值值431) return false;
-      if (本地值428.includes('电信') && !值值430) return false;
-      return true;
-    });
-  } catch (事件值427) {}
-  return [];
-}
-async function 获取值解析值(网址426) {
-  try {
-    const 响应425 = await fetch(网址426, {
-      headers: {
-        'User-Agent': 'Mozilla/5.0'
-      }
-    });
-    if (!响应425.ok) return [];
-    const 页面 = await 响应425.text();
-    const 结果列表424 = [];
-    const 值正则423 = /<tr[\s\S]*?<\/tr>/g;
-    const 值正则422 = /<td data-label="线路名称">(.+?)<\/td>[\s\S]*?<td data-label="优选地址">([\d.:a-fA-F\[\]]+)<\/td>[\s\S]*?<td data-label="数据中心">(.*?)<\/td>/;
-    let 本地值421;
-    while ((本地值421 = 值正则423.exec(页面)) !== null) {
-      const 值值419 = 本地值421[0].match(值正则422);
-      if (!值值419) continue;
-      const 地址434 = 规范化节点主机(值值419[2]);
-      if (!地址434) continue;
-      结果列表424.push({
-        isp: 值值419[1].replace(/<.*?>/g, '').trim(),
-        ip: 地址434,
-        colo: (值值419[3] || '').replace(/<.*?>/g, '').trim()
-      });
-    }
-    return 结果列表424;
-  } catch (错误418) {
-    return [];
-  }
-}
-
 function 解析代理配置(地址249) {
   let 剩余地址 = String(地址249 || '').trim();
   // 按前缀识别代理种类，无前缀保持原有行为（套接字5）
@@ -1660,8 +1534,8 @@ async function 处理订阅值(请求241, 用户240 = null) {
       altPassword: 解码64('VHJvamFuIOWvhueggSAo5Y+v6YCJKQ=='),
       customPath: '自定义路径 (d)',
       customIP: 解码64('6Ieq5a6a5LmJUHJveHlJUCAocCk='),
-      preferredIPs: '优选IP列表 (yx)',
-      preferredIPsURL: '优选IP来源URL (yxURL)',
+      preferredIPs: '手填优选地址',
+      preferredIPsURL: '自定义优选 URL',
       latencyTest: '延迟测试',
       latencyTestIP: '测试IP/域名',
       latencyTestIPPlaceholder: '输入IP或域名，多个用逗号分隔',
@@ -1826,7 +1700,7 @@ async function 处理订阅值(请求241, 用户240 = null) {
       customPath: 'مسیر سفارشی (d)',
       customIP: 解码64('UHJveHlJUCDYs9mB2KfYsdi024wgKHAp'),
       preferredIPs: 'لیست IP ترجیحی (yx)',
-      preferredIPsURL: 'URL منبع IP ترجیحی (yxURL)',
+      preferredIPsURL: 'نشانی سفارشی فهرست ترجیحی',
       latencyTest: 'تست تاخیر',
       latencyTestIP: 'IP/دامنه تست',
       latencyTestIPPlaceholder: 'IP یا دامنه وارد کنید، چند مورد با کاما جدا شوند',
@@ -2130,14 +2004,34 @@ async function 处理订阅值(请求241, 用户240 = null) {
                                 <small>${是否值236 ? 解码64('2KLYr9ix2LMg2Ygg2b7ZiNix2KogUHJveHlJUCDYs9mB2KfYsdi024w=') : 解码64('6Ieq5a6a5LmJUHJveHlJUOWcsOWdgOWSjOerr+WPow==')}</small>
                         </div>
                         <div id="secPreferred">
-                                <label class="field-label">${翻译值.preferredIPs}</label>
-                                <textarea id="yx" rows="8" spellcheck="false" placeholder="104.16.1.1:443#日本节点&#10;[2606:4700::1111]:443#IPv6节点&#10;example.com:8443#域名节点" style="min-height: 180px; resize: vertical;"></textarea>
-                                <small>${是否值236 ? 'فرمت: IP:پورت#نام گره یا IP:پورت (بدون # از نام پیش‌فرض استفاده می‌شود). پشتیبانی از چندین مورد، با خط جدید یا کاما جدا می‌شوند. <span class="warn">IP های اضافه شده از طریق API به طور خودکار در اینجا نمایش داده می‌شوند.</span>' : '格式: IP:端口#节点名称 或 IP:端口 (无#则使用默认名称)。每行一个，也支持英文逗号分隔。<span class="warn">API添加的IP会自动显示在这里。</span>'}</small>
+                            <div class="field-label">${是否值236 ? 'فهرست ترجیحی' : '优选榜单'}</div>
+                            <div class="mt-4 grid gap-4 sm:grid-cols-2">
+                                <div>
+                                    <label class="field-label" for="preferredIpLimit">${是否值236 ? 'تعداد IP' : '优选 IP'}</label>
+                                    <select id="preferredIpLimit">
+                                        <option value="">${是否值236 ? 'فهرست پیش‌فرض' : '原有优选'}</option>
+                                        ${preferredLimits.map(limit => `<option value="${limit}">Top ${limit}</option>`).join('')}
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="field-label" for="preferredDomainLimit">${是否值236 ? 'تعداد دامنه' : '优选域名'}</label>
+                                    <select id="preferredDomainLimit">
+                                        <option value="">${是否值236 ? 'فهرست پیش‌فرض' : '原有优选'}</option>
+                                        ${preferredLimits.map(limit => `<option value="${limit}">Top ${limit}</option>`).join('')}
+                                    </select>
+                                </div>
+                            </div>
+                            <small>${是否值236 ? 'گزینه Top نخستین موارد جدول را برمی‌دارد. فهرست دستی اولویت دارد.' : 'Top 档位按榜单顺序取前 N 个。手填地址有内容时优先使用手填列表。'}</small>
                         </div>
                         <div>
-                                <label class="field-label">${翻译值.preferredIPsURL}</label>
-                                <input type="text" id="yxURL" placeholder="${是否值236 ? 'URL منبع لیست IP ترجیحی را وارد کنید' : '输入优选IP列表来源URL'}">
-                                <small>${是否值236 ? 'URL منبع لیست IP ترجیحی سفارشی، اگر خالی بگذارید از آدرس پیش‌فرض استفاده می‌شود' : '自定义优选IP列表来源URL，留空则使用默认地址'}</small>
+                                <label class="field-label">${翻译值.preferredIPs}</label>
+                                <textarea id="yx" rows="8" spellcheck="false" placeholder="104.16.1.1:443#日本节点&#10;[2606:4700::1111]:443#IPv6节点&#10;example.com:8443#域名节点" style="min-height: 180px; resize: vertical;"></textarea>
+                                <small>${是否值236 ? 'فرمت: IP:پورت#نام گره یا IP:پورت (بدون # از نام پیش‌فرض استفاده می‌شود). پشتیبانی از چندین مورد، با خط جدید یا کاما جدا می‌شوند. <span class="warn">IP های اضافه شده از طریق API به طور خودکار در اینجا نمایش داده می‌شوند.</span>' : 'IP 或域名都可以填，支持附端口和备注。每行一个，也可用英文逗号分隔。<span class="warn">通过 API 添加的地址也会显示在这里。</span>'}</small>
+                        </div>
+                        <div>
+                                <label class="field-label" for="yxURL">${翻译值.preferredIPsURL}</label>
+                                <input type="text" id="yxURL" placeholder="${是否值236 ? 'URL منبع لیست IP ترجیحی را وارد کنید' : '输入 IP 或域名列表的 URL'}">
+                                <small>${是否值236 ? 'با فعال کردن گزینه مخزن، چند نشانی را می‌توانید با ویرگول جدا کنید.' : '启用自定义优选后，URL 列表可与 Top 榜单一起用。选「原有优选」时，URL 列表会替代原有 IP。'}</small>
                         </div>
                         
                         <div class="panel-box">
@@ -2299,7 +2193,7 @@ async function 处理订阅值(请求241, 用户240 = null) {
                                         </label>
                                     </div>
                                 </div>
-                                    <small>选择要使用的IP版本和运营商，未选中的将被过滤</small>
+                                    <small>IP 版本适用于所有档位。运营商只筛选原有优选。</small>
                             </div>
                         </div>
                         <div>
@@ -3143,6 +3037,14 @@ function 同步联动界面状态() {
   更新工作器地区状态();
 }
 
+const readPreferredSelection = ${parsePreferredSelection.toString()};
+const writePreferredSelection = ${formatPreferredSelection.toString()};
+const preferredCounts = ${JSON.stringify(preferredLimits)};
+
+function 读取优选来源配置() {
+  return writePreferredSelection(读取字段值('preferredIpLimit'), 读取字段值('preferredDomainLimit'), 读取字段值('yxURL'));
+}
+
 function 应用配置到界面(配置) {
   写入字段值('wkRegion', 配置.wk);
   写入开关值('freeCpu', 配置.freeCpu, false);
@@ -3170,7 +3072,10 @@ function 应用配置到界面(配置) {
   写入字段值('customPath', 配置.d);
   写入字段值('customIP', 配置.p);
   写入字段值('yx', (配置.yx || '').split(/[,\\r\\n]+/).map(值 => 值.trim()).filter(Boolean).join('\\n'));
-  写入字段值('yxURL', 配置.yxURL);
+  const 来源 = readPreferredSelection(配置.yxURL, preferredCounts);
+  写入字段值('preferredIpLimit', 来源.ip);
+  写入字段值('preferredDomainLimit', 来源.domain);
+  写入字段值('yxURL', 来源.urls);
   写入字段值('socksConfig', 配置.s);
   写入字段值('customHomepage', 配置.homepage);
   写入字段值('apiEnabled', 配置.ae);
@@ -3196,7 +3101,7 @@ function 收集界面配置() {
     d: 读取字段值('customPath'),
     p: 读取字段值('customIP'),
     yx: 读取字段值('yx'),
-    yxURL: 读取字段值('yxURL'),
+    yxURL: 读取优选来源配置(),
     s: 读取字段值('socksConfig'),
     homepage: 读取字段值('customHomepage'),
     scu: 读取字段值('scu'),
@@ -3946,7 +3851,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const 配置数据20021 = {
           p: document.getElementById('customIP').value,
           yx: 新值20022,
-          yxURL: document.getElementById('yxURL').value,
+          yxURL: 读取优选来源配置(),
           s: document.getElementById('socksConfig').value
         };
         await 保存配置(配置数据20021);
@@ -3978,7 +3883,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const 配置数据 = {
           p: document.getElementById('customIP').value,
           yx: 新值,
-          yxURL: document.getElementById('yxURL').value,
+          yxURL: 读取优选来源配置(),
           s: document.getElementById('socksConfig').value
         };
         await 保存配置(配置数据);
@@ -4440,8 +4345,7 @@ function 获取叉HTTP填充标识(标识串) {
   return { 头: 标识串.slice(1, 7), 键: '_' + 标识串.slice(25, 31) };
 }
 
-async function 获取值解析新地址列表() {
-  const 网址113 = 优选地址源;
+async function 获取值解析新地址列表(网址113) {
   try {
     const 网址列表112 = 网址113.includes(',') ? 网址113.split(',').map(网址值111 => 网址值111.trim()).filter(网址值 => 网址值) : [网址113];
     const 接口结果列表 = await 获取优选接口(网址列表112, '443', 5000);
