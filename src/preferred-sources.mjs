@@ -81,8 +81,10 @@ export async function rankedPreferredResponse(path, method, load = loadPreferred
   const match = path.match(/^\/preferred\/(ip|domain)\/top(10|20|100)\.txt$/);
   if (!match) return null;
   const snapshot = await load();
-  const items = match[1] === 'ip' ? snapshot.ips : snapshot.domains;
-  const text = items.slice(0, Number(match[2])).map(host => `${isIP(host) === 6 ? `[${host}]` : host}:443#${host}`).join('\n') + '\n';
+  const ipList = match[1] === 'ip';
+  const items = ipList ? snapshot.ips : snapshot.domains;
+  const remark = ipList ? '优选IP' : '优选域名';
+  const text = items.slice(0, Number(match[2])).map(host => `${isIP(host) === 6 ? `[${host}]` : host}:443#${remark}`).join('\n') + '\n';
   return new Response(method === 'HEAD' ? null : text, {
     headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Access-Control-Allow-Origin': '*' },
   });

@@ -45,8 +45,9 @@ test('公开 TXT 只取现有地址，榜单不足时保留原榜实际数量', 
   const ip = await rankedPreferredResponse('/preferred/ip/top100.txt', 'GET', load);
   const domain = await rankedPreferredResponse('/preferred/domain/top10.txt', 'GET', load);
   const head = await rankedPreferredResponse('/preferred/domain/top20.txt', 'HEAD', load);
-  assert.equal((await ip.text()).trim().split('\n').length, bundledCatalog.ips.length);
-  assert.deepEqual((await domain.text()).trim().split('\n').map(line => line.split(':443#')[0]), bundledCatalog.domains.slice(0, 10));
+  const ipLines = bundledCatalog.ips.map(host => `${host.includes(':') ? `[${host}]` : host}:443#优选IP`);
+  assert.deepEqual((await ip.text()).trim().split('\n'), ipLines);
+  assert.deepEqual((await domain.text()).trim().split('\n'), bundledCatalog.domains.slice(0, 10).map(host => `${host}:443#优选域名`));
   assert.equal(await head.text(), '');
   assert.equal(await rankedPreferredResponse('/preferred/domain/top50.txt', 'GET', load), null);
 });
